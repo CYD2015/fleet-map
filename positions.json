@@ -1,7 +1,23 @@
 {
- "generated_utc": "2026-11-29T14:12:33Z",
+ "generated_utc": "2026-11-29T15:05:28Z",
  "source": "AISStream.io",
  "boats": [
+  {
+   "mmsi": "319211480",
+   "name": "ZAZOU",
+   "lat": 43.58665,
+   "lon": 7.13045,
+   "sog": 0,
+   "time_utc": "2026-11-29T15:04:32Z"
+  },
+  {
+   "mmsi": "215186000",
+   "name": "ARTISAN",
+   "lat": 37.93183,
+   "lon": 23.65054,
+   "sog": 0,
+   "time_utc": "2026-11-29T14:59:41Z"
+  },
   {
    "mmsi": "319187600",
    "name": "LADY A",
@@ -12,14 +28,14 @@
   }
  ],
  "diagnostics": {
-  "fleet_messages": 1,
+  "fleet_messages": 2,
   "connection_attempts": 2,
   "errors": [
    "prova Manica: TimeoutError: timed out during opening handshake",
    "tentativo 1: TimeoutError: timed out during opening handshake"
   ],
   "fleet_size": 21,
-  "received_this_run": 1,
+  "received_this_run": 2,
   "listen_seconds": 480
  }
 }
