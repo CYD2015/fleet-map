@@ -1,7 +1,145 @@
 [
-  {"mmsi": "319261500", "nome": ""},
-  {"mmsi": "368376870", "nome": ""},
-  {"mmsi": "256517000", "nome": ""},
-  {"mmsi": "319236800", "nome": ""},
-  {"mmsi": "339794000", "nome": ""}
+ {
+  "mmsi": "319160100",
+  "nome": "LUMINOSITY",
+  "cantiere": "Benetti",
+  "lunghezza_m": 108,
+  "imo": "9754032"
+ },
+ {
+  "mmsi": "339794000",
+  "nome": "SPECTRE",
+  "cantiere": "Benetti",
+  "lunghezza_m": 69,
+  "imo": "9837999"
+ },
+ {
+  "mmsi": "229624000",
+  "nome": "TRIUMPH",
+  "cantiere": "Benetti",
+  "lunghezza_m": 65,
+  "imo": "9799941"
+ },
+ {
+  "mmsi": "319211480",
+  "nome": "ZAZOU",
+  "cantiere": "Benetti",
+  "lunghezza_m": 65,
+  "imo": "9799965"
+ },
+ {
+  "mmsi": "319236800",
+  "nome": "CALEX",
+  "cantiere": "Benetti",
+  "lunghezza_m": 67,
+  "imo": "9887061"
+ },
+ {
+  "mmsi": "215186000",
+  "nome": "ARTISAN",
+  "cantiere": "Benetti",
+  "lunghezza_m": 63,
+  "imo": "9779276"
+ },
+ {
+  "mmsi": "319261500",
+  "nome": "BRAVISSIMA",
+  "cantiere": "Benetti",
+  "lunghezza_m": 62,
+  "imo": "9921738"
+ },
+ {
+  "mmsi": "319187600",
+  "nome": "LADY A",
+  "cantiere": "Benetti",
+  "lunghezza_m": 67,
+  "imo": "9942744"
+ },
+ {
+  "mmsi": "256517000",
+  "nome": "KASPER 7",
+  "cantiere": "Benetti",
+  "lunghezza_m": 67,
+  "imo": "9917385"
+ },
+ {
+  "mmsi": "256922000",
+  "nome": "PAPA JOE",
+  "cantiere": "Benetti",
+  "lunghezza_m": 44,
+  "imo": "1062914"
+ },
+ {
+  "mmsi": "319303300",
+  "nome": "JUNO'S 7",
+  "cantiere": "Benetti",
+  "lunghezza_m": 44,
+  "imo": "1109712"
+ },
+ {
+  "mmsi": "319202300",
+  "nome": "DONNA SANTA II",
+  "cantiere": "Benetti",
+  "lunghezza_m": 44
+ },
+ {
+  "mmsi": "319015100",
+  "nome": "SUNRAYS",
+  "cantiere": "Oceanco",
+  "lunghezza_m": 87,
+  "imo": "1010351"
+ },
+ {
+  "mmsi": "319321400",
+  "nome": "ANDALA II",
+  "cantiere": "Baglietto",
+  "lunghezza_m": 40
+ },
+ {
+  "mmsi": "319300900",
+  "nome": "TREMENDA",
+  "cantiere": "Cantiere delle Marche",
+  "lunghezza_m": 45,
+  "imo": "1107453"
+ },
+ {
+  "mmsi": "319362200",
+  "nome": "MON COEUR",
+  "cantiere": "Cantiere delle Marche",
+  "lunghezza_m": 31,
+  "imo": "1161007"
+ },
+ {
+  "mmsi": "378114475",
+  "nome": "SINGOLARE",
+  "cantiere": "Tankoa",
+  "lunghezza_m": 45,
+  "imo": "1061960"
+ },
+ {
+  "mmsi": "319187300",
+  "nome": "GO",
+  "cantiere": "Tankoa",
+  "lunghezza_m": 45,
+  "imo": "1022158"
+ },
+ {
+  "mmsi": "368376870",
+  "nome": "A SALT WEAPON",
+  "cantiere": "Ocean Alexander",
+  "lunghezza_m": 34.6
+ },
+ {
+  "mmsi": "378415000",
+  "nome": "PICCOLO",
+  "cantiere": "Alpha Custom Yacht",
+  "lunghezza_m": 42.6,
+  "imo": "1067031"
+ },
+ {
+  "mmsi": "538071499",
+  "nome": "ANDREIKA IV",
+  "cantiere": "Alpha Custom Yacht",
+  "lunghezza_m": 31
+ }
 ]
