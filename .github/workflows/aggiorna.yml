@@ -13,12 +13,13 @@ permissions:
   id-token: write
 
 concurrency:
-  group: mappa-flotta
+  group: fleet-map
   cancel-in-progress: false
 
 jobs:
   aggiorna:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -31,6 +32,7 @@ jobs:
 
       - name: Ricevi le posizioni AIS (ascolto 8 minuti)
         if: github.event_name != 'push'
+        continue-on-error: true
         env:
           AIS_API_KEY: ${{ secrets.AIS_API_KEY }}
         run: |
@@ -39,12 +41,18 @@ jobs:
 
       - name: Salva le posizioni nel repository
         if: github.event_name != 'push'
+        continue-on-error: true
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add positions.json
-          git diff --cached --quiet || git commit -m "Aggiorna posizioni"
-          git push
+          if git diff --cached --quiet; then echo "Nessuna novità"; exit 0; fi
+          git commit -m "Aggiorna posizioni"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            echo "Push non riuscito, nuovo tentativo tra 10 secondi"; sleep 10
+          done
+          exit 1
 
       - name: Prepara il sito
         run: |
