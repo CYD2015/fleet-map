@@ -34,7 +34,7 @@
   #strip { position: relative; flex: none; will-change: transform;
     background-image: var(--land-img), var(--sea-tile);
     background-repeat: repeat-x, repeat;
-    animation: scroll var(--period, 5s) linear infinite; }
+    animation: scroll var(--period, 20s) linear infinite; }
   #strip:has(.hit:hover) { animation-play-state: paused; }   /* si ferma sul punto per leggere */
   @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(calc(-1 * var(--w))); } }
   @media (prefers-reduced-motion: reduce) { #strip { animation: none; } }
