@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T12:05:57Z",
+ "generated_utc": "2026-11-29T13:20:02Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -12,15 +12,15 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 1,
-  "fleet_messages": 1,
+  "stream_test_messages_15s": 0,
+  "fleet_messages": 0,
   "connection_attempts": 3,
   "errors": [
    "tentativo 1: TimeoutError: timed out during opening handshake",
    "tentativo 2: TimeoutError: timed out during opening handshake"
   ],
   "fleet_size": 21,
-  "received_this_run": 1,
+  "received_this_run": 0,
   "listen_seconds": 480
  }
 }
