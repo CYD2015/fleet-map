@@ -41,7 +41,7 @@
 
   .dot { position: absolute; border-radius: 50%; background: var(--dot); pointer-events: none;
     transform: translate(-50%, -50%); }
-  .hit { position: absolute; width: 18px; height: 18px; border-radius: 50%; cursor: pointer;
+  .hit { position: absolute; width: 22px; height: 22px; border-radius: 50%; cursor: pointer;
     transform: translate(-50%, -50%); }
 
   #tip { position: fixed; pointer-events: none; background: #fff; color: var(--ink);
@@ -83,8 +83,8 @@
 /* ===== Impostazioni ===================================================== */
 const CONFIG = {
   dataFile: "positions.json",   // file scritto da aggiorna_posizioni.py
-  dotDiameterPt: 3,             // cerchietti da 3 pt
-  periodSeconds: 5,             // tempo per un giro completo del mondo
+  dotDiameterPt: 10,            // cerchietti da 10 pt
+  periodSeconds: 20,            // tempo per un giro completo del mondo
   seaTilePx: 512,               // dimensione indicativa della texture del mare
 };
 /* ======================================================================== */

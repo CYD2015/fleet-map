@@ -32,6 +32,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+DIAG = {}   # informazioni di controllo scritte in positions.json
 
 
 def now_iso():
@@ -67,10 +68,35 @@ def valid(lat, lon):
 
 
 # ---------------------------------------------------------------- AISStream
-async def _aisstream(fleet, key, seconds):
-    import websockets  # pip install websockets
+URL_AIS = "wss://stream.aisstream.io/v0/stream"
 
-    found = {}
+
+async def _stream_check(key, seconds=15):
+    """Prova di funzionamento: ascolta tutte le navi nella Manica per pochi
+    secondi. Se arrivano messaggi, la chiave e il flusso funzionano."""
+    import websockets
+    sub = {"APIKey": key, "BoundingBoxes": [[[49.5, -2.5], [51.5, 2.0]]],
+           "FilterMessageTypes": ["PositionReport"]}
+    n = 0
+    loop = asyncio.get_running_loop()
+    deadline = loop.time() + seconds
+    async with websockets.connect(URL_AIS, open_timeout=20) as ws:
+        await ws.send(json.dumps(sub))
+        while loop.time() < deadline:
+            try:
+                raw = await asyncio.wait_for(ws.recv(), timeout=max(0.5, deadline - loop.time()))
+            except asyncio.TimeoutError:
+                break
+            msg = json.loads(raw)
+            if "error" in msg:
+                raise RuntimeError(f"AISStream: {msg['error']}")
+            n += 1
+    return n
+
+
+async def _listen(fleet, key, deadline, found):
+    """Una connessione: riempie `found` finché arriva la scadenza o cade il collegamento."""
+    import websockets
     sub = {
         "APIKey": key,
         "BoundingBoxes": [[[-90, -180], [90, 180]]],
@@ -79,8 +105,7 @@ async def _aisstream(fleet, key, seconds):
                                "ExtendedClassBPositionReport"],
     }
     loop = asyncio.get_running_loop()
-    deadline = loop.time() + seconds
-    async with websockets.connect("wss://stream.aisstream.io/v0/stream") as ws:
+    async with websockets.connect(URL_AIS, open_timeout=20) as ws:
         await ws.send(json.dumps(sub))  # va inviato entro 3 secondi
         while loop.time() < deadline and len(found) < len(fleet):
             try:
@@ -96,6 +121,7 @@ async def _aisstream(fleet, key, seconds):
             mmsi = str(meta.get("MMSI") or body.get("UserID") or "")
             if mmsi not in fleet:
                 continue
+            DIAG["fleet_messages"] = DIAG.get("fleet_messages", 0) + 1
             lat = body.get("Latitude", meta.get("latitude", meta.get("Latitude")))
             lon = body.get("Longitude", meta.get("longitude", meta.get("Longitude")))
             if not valid(lat, lon):
@@ -108,14 +134,45 @@ async def _aisstream(fleet, key, seconds):
                 "time_utc": now_iso(),
             }
             print(f"  ✓ {mmsi} {found[mmsi]['name']}  {lat:.4f}, {lon:.4f}")
-    return found
+
+
+async def _aisstream(fleet, key, seconds, found):
+    errors = []
+    try:
+        DIAG["stream_test_messages_15s"] = await _stream_check(key)
+        print(f"Prova flusso AIS (Manica, 15 s): {DIAG['stream_test_messages_15s']} messaggi")
+    except Exception as e:  # la prova non deve bloccare la raccolta
+        errors.append(f"prova Manica: {type(e).__name__}: {e}")
+        print("! " + errors[-1])
+        if "AISStream:" in str(e):   # chiave non valida o simili: inutile continuare
+            DIAG["errors"] = errors
+            return
+    DIAG["fleet_messages"] = 0
+    loop = asyncio.get_running_loop()
+    deadline = loop.time() + seconds
+    attempts = 0
+    while loop.time() < deadline - 5 and len(found) < len(fleet) and attempts < 6:
+        attempts += 1
+        try:
+            await _listen(fleet, key, deadline, found)
+        except Exception as e:  # collegamento caduto: annoto e riprovo
+            errors.append(f"tentativo {attempts}: {type(e).__name__}: {e}")
+            print("! " + errors[-1])
+            if "AISStream:" in str(e):
+                break
+            await asyncio.sleep(5)
+    DIAG["connection_attempts"] = attempts
+    if errors:
+        DIAG["errors"] = errors[-6:]
 
 
 def fetch_aisstream(fleet, key, seconds):
     if len(fleet) > 200:
         print("! AISStream accetta al massimo 200 MMSI per connessione: uso i primi 200.",
               file=sys.stderr)
-    return asyncio.run(_aisstream(fleet, key, seconds))
+    found = {}
+    asyncio.run(_aisstream(fleet, key, seconds, found))
+    return found
 
 
 # ----------------------------------------------------------- MyShipTracking
@@ -163,17 +220,25 @@ def main():
                     help="AISStream: secondi di ascolto (default 360 = 6 minuti)")
     a = ap.parse_args()
 
-    if not a.key:
-        sys.exit("Manca la chiave API: usa --key oppure export AIS_API_KEY=...")
-
     fleet = load_fleet(a.fleet)
     previous = load_previous(a.out)
     print(f"Flotta: {len(fleet)} barche · fonte: {a.source}")
 
-    if a.source == "aisstream":
-        found = fetch_aisstream(fleet, a.key, a.listen)
+    # Qualunque problema viene annotato in positions.json invece di fermare tutto:
+    # la mappa resta pubblicata con le ultime posizioni note.
+    found = {}
+    if not a.key:
+        DIAG["errors"] = ["Manca la chiave API (secret AIS_API_KEY vuoto o assente)"]
+        print("! " + DIAG["errors"][0])
     else:
-        found = fetch_myshiptracking(fleet, a.key)
+        try:
+            if a.source == "aisstream":
+                found = fetch_aisstream(fleet, a.key, a.listen)
+            else:
+                found = fetch_myshiptracking(fleet, a.key)
+        except Exception as e:
+            DIAG.setdefault("errors", []).append(f"{type(e).__name__}: {e}")
+            print("! " + DIAG["errors"][-1])
 
     boats = []
     for mmsi, nome in fleet.items():
@@ -188,6 +253,8 @@ def main():
         "generated_utc": now_iso(),
         "source": {"aisstream": "AISStream.io", "myshiptracking": "MyShipTracking"}[a.source],
         "boats": boats,
+        "diagnostics": {**DIAG, "fleet_size": len(fleet), "received_this_run": len(found),
+                        "listen_seconds": a.listen if a.source == "aisstream" else None},
     }
     tmp = Path(a.out).with_suffix(".tmp")
     tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
