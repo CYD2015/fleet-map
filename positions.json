@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T21:06:48Z",
+ "generated_utc": "2026-11-29T23:05:31Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -13,10 +13,10 @@
   {
    "mmsi": "215186000",
    "name": "ARTISAN",
-   "lat": 37.93182,
-   "lon": 23.65053,
+   "lat": 37.93183,
+   "lon": 23.65056,
    "sog": 0,
-   "time_utc": "2026-11-29T17:05:43Z"
+   "time_utc": "2026-11-29T23:02:46Z"
   },
   {
    "mmsi": "319187600",
@@ -29,10 +29,10 @@
   {
    "mmsi": "256517000",
    "name": "KASPER 7",
-   "lat": 43.73595,
-   "lon": 7.42796,
+   "lat": 43.73594,
+   "lon": 7.42795,
    "sog": 0,
-   "time_utc": "2026-11-29T16:59:31Z"
+   "time_utc": "2026-11-29T23:02:27Z"
   },
   {
    "mmsi": "256922000",
@@ -52,7 +52,7 @@
   }
  ],
  "diagnostics": {
-  "fleet_messages": 3,
+  "fleet_messages": 2,
   "connection_attempts": 1,
   "errors": [
    "prova Manica: TimeoutError: timed out during opening handshake"
