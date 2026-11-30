@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T03:21:58Z",
+ "generated_utc": "2026-11-30T05:32:42Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -45,18 +45,20 @@
   {
    "mmsi": "378114475",
    "name": "SINGOLARE",
-   "lat": 44.41684,
+   "lat": 44.41683,
    "lon": 8.83746,
    "sog": 0,
-   "time_utc": "2026-11-30T03:15:15Z"
+   "time_utc": "2026-11-30T05:27:29Z"
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 1,
-  "fleet_messages": 6,
+  "fleet_messages": 1,
   "connection_attempts": 1,
+  "errors": [
+   "prova Manica: TimeoutError: timed out during opening handshake"
+  ],
   "fleet_size": 21,
-  "received_this_run": 4,
+  "received_this_run": 1,
   "listen_seconds": 480
  }
 }
