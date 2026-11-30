@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T01:38:07Z",
+ "generated_utc": "2026-11-30T03:21:58Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -13,10 +13,10 @@
   {
    "mmsi": "215186000",
    "name": "ARTISAN",
-   "lat": 37.93183,
-   "lon": 23.65056,
+   "lat": 37.93182,
+   "lon": 23.65052,
    "sog": 0,
-   "time_utc": "2026-11-29T23:02:46Z"
+   "time_utc": "2026-11-30T03:20:48Z"
   },
   {
    "mmsi": "319187600",
@@ -29,31 +29,31 @@
   {
    "mmsi": "256517000",
    "name": "KASPER 7",
-   "lat": 43.73594,
+   "lat": 43.73595,
    "lon": 7.42795,
    "sog": 0,
-   "time_utc": "2026-11-29T23:02:27Z"
+   "time_utc": "2026-11-30T03:17:29Z"
   },
   {
    "mmsi": "256922000",
    "name": "PAPA JOE",
-   "lat": 44.40889,
-   "lon": 8.92154,
+   "lat": 44.4089,
+   "lon": 8.92158,
    "sog": 0,
-   "time_utc": "2026-11-30T01:36:02Z"
+   "time_utc": "2026-11-30T03:21:02Z"
   },
   {
    "mmsi": "378114475",
    "name": "SINGOLARE",
-   "lat": 44.41683,
+   "lat": 44.41684,
    "lon": 8.83746,
    "sog": 0,
-   "time_utc": "2026-11-30T01:36:12Z"
+   "time_utc": "2026-11-30T03:15:15Z"
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 16,
-  "fleet_messages": 5,
+  "stream_test_messages_15s": 1,
+  "fleet_messages": 6,
   "connection_attempts": 1,
   "fleet_size": 21,
   "received_this_run": 4,
