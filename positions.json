@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T16:32:39Z",
+ "generated_utc": "2026-12-02T20:13:54Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -21,10 +21,10 @@
   {
    "mmsi": "319187600",
    "name": "LADY A",
-   "lat": 44.39498,
-   "lon": 8.9326,
+   "lat": 44.39502,
+   "lon": 8.93265,
    "sog": 0,
-   "time_utc": "2026-12-01T20:18:00Z"
+   "time_utc": "2026-12-02T20:09:03Z"
   },
   {
    "mmsi": "256517000",
@@ -45,10 +45,10 @@
   {
    "mmsi": "319321400",
    "name": "ANDALA II",
-   "lat": 26.12201,
-   "lon": -80.1085,
+   "lat": 26.09864,
+   "lon": -80.16358,
    "sog": 0,
-   "time_utc": "2026-12-02T08:52:43Z"
+   "time_utc": "2026-12-02T20:12:12Z"
   },
   {
    "mmsi": "378114475",
@@ -60,18 +60,13 @@
   }
  ],
  "diagnostics": {
-  "fleet_messages": 0,
-  "connection_attempts": 6,
+  "fleet_messages": 5,
+  "connection_attempts": 1,
   "errors": [
-   "tentativo 1: InvalidStatus: server rejected WebSocket connection: HTTP 503",
-   "tentativo 2: TimeoutError: timed out during opening handshake",
-   "tentativo 3: TimeoutError: timed out during opening handshake",
-   "tentativo 4: TimeoutError: timed out during opening handshake",
-   "tentativo 5: TimeoutError: timed out during opening handshake",
-   "tentativo 6: TimeoutError: timed out during opening handshake"
+   "prova Manica: TimeoutError: timed out during opening handshake"
   ],
   "fleet_size": 21,
-  "received_this_run": 0,
+  "received_this_run": 2,
   "listen_seconds": 480
  }
 }
