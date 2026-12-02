@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T12:22:06Z",
+ "generated_utc": "2026-12-02T16:32:39Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -63,7 +63,7 @@
   "fleet_messages": 0,
   "connection_attempts": 6,
   "errors": [
-   "tentativo 1: TimeoutError: timed out during opening handshake",
+   "tentativo 1: InvalidStatus: server rejected WebSocket connection: HTTP 503",
    "tentativo 2: TimeoutError: timed out during opening handshake",
    "tentativo 3: TimeoutError: timed out during opening handshake",
    "tentativo 4: TimeoutError: timed out during opening handshake",
