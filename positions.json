@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T22:08:50Z",
+ "generated_utc": "2026-12-03T00:12:27Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -16,7 +16,7 @@
    "lat": 37.93182,
    "lon": 23.65055,
    "sog": 0,
-   "time_utc": "2026-12-02T08:54:16Z"
+   "time_utc": "2026-12-03T00:12:24Z"
   },
   {
    "mmsi": "319187600",
@@ -30,9 +30,9 @@
    "mmsi": "256517000",
    "name": "KASPER 7",
    "lat": 43.73594,
-   "lon": 7.42796,
+   "lon": 7.42795,
    "sog": 0,
-   "time_utc": "2026-12-01T04:20:34Z"
+   "time_utc": "2026-12-03T00:05:51Z"
   },
   {
    "mmsi": "256922000",
@@ -48,7 +48,7 @@
    "lat": 26.09864,
    "lon": -80.16358,
    "sog": 0,
-   "time_utc": "2026-12-02T20:12:12Z"
+   "time_utc": "2026-12-03T00:11:53Z"
   },
   {
    "mmsi": "378114475",
@@ -60,18 +60,14 @@
   }
  ],
  "diagnostics": {
-  "fleet_messages": 0,
-  "connection_attempts": 6,
+  "fleet_messages": 5,
+  "connection_attempts": 2,
   "errors": [
-   "tentativo 1: TimeoutError: timed out during opening handshake",
-   "tentativo 2: TimeoutError: timed out during opening handshake",
-   "tentativo 3: TimeoutError: timed out during opening handshake",
-   "tentativo 4: TimeoutError: timed out during opening handshake",
-   "tentativo 5: TimeoutError: timed out during opening handshake",
-   "tentativo 6: TimeoutError: timed out during opening handshake"
+   "prova Manica: TimeoutError: timed out during opening handshake",
+   "tentativo 1: TimeoutError: timed out during opening handshake"
   ],
   "fleet_size": 21,
-  "received_this_run": 0,
+  "received_this_run": 3,
   "listen_seconds": 480
  }
 }
