@@ -1,22 +1,22 @@
 {
- "generated_utc": "2026-12-04T11:18:40Z",
+ "generated_utc": "2026-12-04T13:40:21Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
-   "lat": 43.58664,
+   "lat": 43.58662,
    "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-04T11:16:58Z"
+   "time_utc": "2026-12-04T13:34:59Z"
   },
   {
    "mmsi": "215186000",
    "name": "ARTISAN",
-   "lat": 37.93181,
-   "lon": 23.65056,
+   "lat": 37.93183,
+   "lon": 23.65055,
    "sog": 0,
-   "time_utc": "2026-12-04T09:29:34Z"
+   "time_utc": "2026-12-04T13:38:36Z"
   },
   {
    "mmsi": "319187600",
@@ -32,7 +32,7 @@
    "lat": 43.73595,
    "lon": 7.42795,
    "sog": 0,
-   "time_utc": "2026-12-04T07:39:07Z"
+   "time_utc": "2026-12-04T13:38:56Z"
   },
   {
    "mmsi": "256922000",
@@ -45,10 +45,10 @@
   {
    "mmsi": "319015100",
    "name": "SUNRAYS",
-   "lat": 26.09989,
-   "lon": -80.11791,
+   "lat": 26.09987,
+   "lon": -80.1179,
    "sog": 0,
-   "time_utc": "2026-12-04T11:17:34Z"
+   "time_utc": "2026-12-04T13:38:35Z"
   },
   {
    "mmsi": "319321400",
@@ -62,21 +62,20 @@
    "mmsi": "378114475",
    "name": "SINGOLARE",
    "lat": 44.41683,
-   "lon": 8.83746,
+   "lon": 8.83745,
    "sog": 0,
-   "time_utc": "2026-12-04T09:30:42Z"
+   "time_utc": "2026-12-04T13:36:43Z"
   }
  ],
  "diagnostics": {
-  "fleet_messages": 2,
-  "connection_attempts": 3,
+  "fleet_messages": 5,
+  "connection_attempts": 2,
   "errors": [
    "prova Manica: TimeoutError: timed out during opening handshake",
-   "tentativo 1: TimeoutError: timed out during opening handshake",
-   "tentativo 2: TimeoutError: timed out during opening handshake"
+   "tentativo 1: TimeoutError: timed out during opening handshake"
   ],
   "fleet_size": 21,
-  "received_this_run": 2,
+  "received_this_run": 5,
   "listen_seconds": 480
  }
 }
