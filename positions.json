@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-04T00:04:42Z",
+ "generated_utc": "2026-12-04T02:37:50Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
-   "lat": 43.58663,
-   "lon": 7.13044,
+   "lat": 43.58664,
+   "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-04T00:01:59Z"
+   "time_utc": "2026-12-04T02:31:56Z"
   },
   {
    "mmsi": "215186000",
@@ -29,34 +29,34 @@
   {
    "mmsi": "256517000",
    "name": "KASPER 7",
-   "lat": 43.73595,
-   "lon": 7.42795,
+   "lat": 43.73594,
+   "lon": 7.42796,
    "sog": 0,
-   "time_utc": "2026-12-03T14:29:53Z"
+   "time_utc": "2026-12-04T02:35:52Z"
   },
   {
    "mmsi": "256922000",
    "name": "PAPA JOE",
    "lat": 44.40889,
-   "lon": 8.92156,
+   "lon": 8.92157,
    "sog": 0,
-   "time_utc": "2026-12-03T06:39:02Z"
+   "time_utc": "2026-12-04T02:36:02Z"
   },
   {
    "mmsi": "319015100",
    "name": "SUNRAYS",
-   "lat": 26.54074,
-   "lon": -79.98035,
-   "sog": 7.1,
-   "time_utc": "2026-12-04T00:04:07Z"
+   "lat": 26.24674,
+   "lon": -80.01107,
+   "sog": 7,
+   "time_utc": "2026-12-04T02:35:18Z"
   },
   {
    "mmsi": "319321400",
    "name": "ANDALA II",
-   "lat": 26.09866,
-   "lon": -80.16356,
+   "lat": 26.09864,
+   "lon": -80.16359,
    "sog": 0,
-   "time_utc": "2026-12-04T00:01:09Z"
+   "time_utc": "2026-12-04T02:31:07Z"
   },
   {
    "mmsi": "378114475",
@@ -68,13 +68,11 @@
   }
  ],
  "diagnostics": {
-  "fleet_messages": 4,
+  "stream_test_messages_15s": 0,
+  "fleet_messages": 5,
   "connection_attempts": 1,
-  "errors": [
-   "prova Manica: TimeoutError: timed out during opening handshake"
-  ],
   "fleet_size": 21,
-  "received_this_run": 3,
+  "received_this_run": 5,
   "listen_seconds": 480
  }
 }
