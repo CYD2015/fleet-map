@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-03T22:10:48Z",
+ "generated_utc": "2026-12-04T00:04:42Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
    "lat": 43.58663,
-   "lon": 7.13045,
+   "lon": 7.13044,
    "sog": 0,
-   "time_utc": "2026-12-03T14:28:53Z"
+   "time_utc": "2026-12-04T00:01:59Z"
   },
   {
    "mmsi": "215186000",
@@ -43,12 +43,20 @@
    "time_utc": "2026-12-03T06:39:02Z"
   },
   {
+   "mmsi": "319015100",
+   "name": "SUNRAYS",
+   "lat": 26.54074,
+   "lon": -79.98035,
+   "sog": 7.1,
+   "time_utc": "2026-12-04T00:04:07Z"
+  },
+  {
    "mmsi": "319321400",
    "name": "ANDALA II",
-   "lat": 26.09864,
-   "lon": -80.16358,
+   "lat": 26.09866,
+   "lon": -80.16356,
    "sog": 0,
-   "time_utc": "2026-12-03T14:32:32Z"
+   "time_utc": "2026-12-04T00:01:09Z"
   },
   {
    "mmsi": "378114475",
@@ -60,18 +68,13 @@
   }
  ],
  "diagnostics": {
-  "fleet_messages": 3,
-  "connection_attempts": 6,
+  "fleet_messages": 4,
+  "connection_attempts": 1,
   "errors": [
-   "prova Manica: TimeoutError: timed out during opening handshake",
-   "tentativo 1: TimeoutError: timed out during opening handshake",
-   "tentativo 2: TimeoutError: timed out during opening handshake",
-   "tentativo 3: TimeoutError: timed out during opening handshake",
-   "tentativo 4: TimeoutError: timed out during opening handshake",
-   "tentativo 5: TimeoutError: timed out during opening handshake"
+   "prova Manica: TimeoutError: timed out during opening handshake"
   ],
   "fleet_size": 21,
-  "received_this_run": 2,
+  "received_this_run": 3,
   "listen_seconds": 480
  }
 }
