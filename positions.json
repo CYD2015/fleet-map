@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T15:29:57Z",
+ "generated_utc": "2026-12-04T17:18:44Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -68,15 +68,18 @@
   }
  ],
  "diagnostics": {
-  "fleet_messages": 3,
-  "connection_attempts": 3,
+  "fleet_messages": 0,
+  "connection_attempts": 6,
   "errors": [
-   "prova Manica: TimeoutError: timed out during opening handshake",
    "tentativo 1: TimeoutError: timed out during opening handshake",
-   "tentativo 2: TimeoutError: timed out during opening handshake"
+   "tentativo 2: TimeoutError: timed out during opening handshake",
+   "tentativo 3: TimeoutError: timed out during opening handshake",
+   "tentativo 4: TimeoutError: timed out during opening handshake",
+   "tentativo 5: TimeoutError: timed out during opening handshake",
+   "tentativo 6: TimeoutError: timed out during opening handshake"
   ],
   "fleet_size": 21,
-  "received_this_run": 3,
+  "received_this_run": 0,
   "listen_seconds": 480
  }
 }
