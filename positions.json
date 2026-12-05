@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T15:02:58Z",
+ "generated_utc": "2026-12-05T17:07:46Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -13,10 +13,10 @@
   {
    "mmsi": "215186000",
    "name": "ARTISAN",
-   "lat": 37.93182,
-   "lon": 23.65055,
+   "lat": 37.93181,
+   "lon": 23.65054,
    "sog": 0,
-   "time_utc": "2026-12-05T11:10:16Z"
+   "time_utc": "2026-12-05T17:07:26Z"
   },
   {
    "mmsi": "319187600",
@@ -53,10 +53,10 @@
   {
    "mmsi": "319321400",
    "name": "ANDALA II",
-   "lat": 26.09864,
+   "lat": 26.09863,
    "lon": -80.16358,
    "sog": 0,
-   "time_utc": "2026-12-05T13:19:20Z"
+   "time_utc": "2026-12-05T17:01:18Z"
   },
   {
    "mmsi": "378114475",
@@ -65,14 +65,22 @@
    "lon": 8.83746,
    "sog": 0,
    "time_utc": "2026-12-05T13:18:46Z"
+  },
+  {
+   "mmsi": "368376870",
+   "name": "A SALT WEAPON",
+   "lat": 26.08701,
+   "lon": -80.1865,
+   "sog": 0,
+   "time_utc": "2026-12-05T17:06:49Z"
   }
  ],
  "diagnostics": {
   "stream_test_messages_15s": 0,
-  "fleet_messages": 5,
+  "fleet_messages": 3,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 5,
+  "received_this_run": 3,
   "listen_seconds": 480
  }
 }
