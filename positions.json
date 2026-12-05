@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T07:33:55Z",
+ "generated_utc": "2026-12-05T09:11:50Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -13,18 +13,18 @@
   {
    "mmsi": "215186000",
    "name": "ARTISAN",
-   "lat": 37.93182,
+   "lat": 37.93181,
    "lon": 23.65055,
    "sog": 0,
-   "time_utc": "2026-12-05T03:19:12Z"
+   "time_utc": "2026-12-05T09:07:15Z"
   },
   {
    "mmsi": "319187600",
    "name": "LADY A",
-   "lat": 44.395,
-   "lon": 8.93258,
+   "lat": 44.39495,
+   "lon": 8.93245,
    "sog": 0,
-   "time_utc": "2026-12-05T01:45:21Z"
+   "time_utc": "2026-12-05T09:09:20Z"
   },
   {
    "mmsi": "256517000",
@@ -45,34 +45,34 @@
   {
    "mmsi": "319015100",
    "name": "SUNRAYS",
-   "lat": 26.09987,
-   "lon": -80.1179,
+   "lat": 26.09986,
+   "lon": -80.11792,
    "sog": 0,
-   "time_utc": "2026-12-05T03:17:34Z"
+   "time_utc": "2026-12-05T09:05:34Z"
   },
   {
    "mmsi": "319321400",
    "name": "ANDALA II",
-   "lat": 26.09864,
+   "lat": 26.09866,
    "lon": -80.16358,
    "sog": 0,
-   "time_utc": "2026-12-04T07:40:10Z"
+   "time_utc": "2026-12-05T09:07:11Z"
   },
   {
    "mmsi": "378114475",
    "name": "SINGOLARE",
-   "lat": 44.41683,
-   "lon": 8.83745,
+   "lat": 44.41682,
+   "lon": 8.83746,
    "sog": 0,
-   "time_utc": "2026-12-05T07:33:46Z"
+   "time_utc": "2026-12-05T09:06:47Z"
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 1,
-  "fleet_messages": 6,
+  "stream_test_messages_15s": 6,
+  "fleet_messages": 5,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 4,
+  "received_this_run": 5,
   "listen_seconds": 480
  }
 }
