@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T01:45:54Z",
+ "generated_utc": "2026-12-05T03:19:38Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -8,7 +8,7 @@
    "lat": 43.58664,
    "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-04T23:08:04Z"
+   "time_utc": "2026-12-05T03:17:06Z"
   },
   {
    "mmsi": "215186000",
@@ -16,7 +16,7 @@
    "lat": 37.93182,
    "lon": 23.65055,
    "sog": 0,
-   "time_utc": "2026-12-04T23:08:53Z"
+   "time_utc": "2026-12-05T03:19:12Z"
   },
   {
    "mmsi": "319187600",
@@ -29,10 +29,10 @@
   {
    "mmsi": "256517000",
    "name": "KASPER 7",
-   "lat": 43.73595,
+   "lat": 43.73594,
    "lon": 7.42796,
    "sog": 0,
-   "time_utc": "2026-12-05T01:45:03Z"
+   "time_utc": "2026-12-05T03:18:02Z"
   },
   {
    "mmsi": "256922000",
@@ -46,9 +46,9 @@
    "mmsi": "319015100",
    "name": "SUNRAYS",
    "lat": 26.09987,
-   "lon": -80.11792,
+   "lon": -80.1179,
    "sog": 0,
-   "time_utc": "2026-12-05T01:38:35Z"
+   "time_utc": "2026-12-05T03:17:34Z"
   },
   {
    "mmsi": "319321400",
@@ -68,11 +68,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 3,
-  "fleet_messages": 6,
+  "stream_test_messages_15s": 5,
+  "fleet_messages": 5,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 5,
+  "received_this_run": 4,
   "listen_seconds": 480
  }
 }
