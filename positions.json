@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T01:33:01Z",
+ "generated_utc": "2026-12-06T03:08:39Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -14,17 +14,17 @@
    "mmsi": "215186000",
    "name": "ARTISAN",
    "lat": 37.93182,
-   "lon": 23.65054,
+   "lon": 23.65055,
    "sog": 0,
-   "time_utc": "2026-12-06T01:25:23Z"
+   "time_utc": "2026-12-06T03:04:24Z"
   },
   {
    "mmsi": "319187600",
    "name": "LADY A",
-   "lat": 44.39493,
+   "lat": 44.39499,
    "lon": 8.93266,
    "sog": 0,
-   "time_utc": "2026-12-05T23:00:26Z"
+   "time_utc": "2026-12-06T03:03:24Z"
   },
   {
    "mmsi": "256517000",
@@ -45,18 +45,18 @@
   {
    "mmsi": "319015100",
    "name": "SUNRAYS",
-   "lat": 26.09987,
-   "lon": -80.11791,
+   "lat": 26.09988,
+   "lon": -80.1179,
    "sog": 0,
-   "time_utc": "2026-12-06T01:29:33Z"
+   "time_utc": "2026-12-06T03:02:34Z"
   },
   {
    "mmsi": "319321400",
    "name": "ANDALA II",
    "lat": 26.09864,
-   "lon": -80.16358,
+   "lon": -80.16357,
    "sog": 0,
-   "time_utc": "2026-12-05T22:58:16Z"
+   "time_utc": "2026-12-06T03:04:21Z"
   },
   {
    "mmsi": "378114475",
@@ -64,7 +64,7 @@
    "lat": 44.41683,
    "lon": 8.83747,
    "sog": 0,
-   "time_utc": "2026-12-05T21:06:51Z"
+   "time_utc": "2026-12-06T03:03:53Z"
   },
   {
    "mmsi": "368376870",
@@ -76,9 +76,14 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 4,
-  "fleet_messages": 6,
-  "connection_attempts": 1,
+  "fleet_messages": 5,
+  "connection_attempts": 4,
+  "errors": [
+   "prova Manica: TimeoutError: timed out during opening handshake",
+   "tentativo 1: TimeoutError: timed out during opening handshake",
+   "tentativo 2: TimeoutError: timed out during opening handshake",
+   "tentativo 3: TimeoutError: timed out during opening handshake"
+  ],
   "fleet_size": 21,
   "received_this_run": 5,
   "listen_seconds": 480
