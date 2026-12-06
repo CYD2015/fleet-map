@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T15:06:46Z",
+ "generated_utc": "2026-12-06T17:06:33Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -53,10 +53,10 @@
   {
    "mmsi": "319321400",
    "name": "ANDALA II",
-   "lat": 26.09865,
+   "lat": 26.09864,
    "lon": -80.16358,
    "sog": 0,
-   "time_utc": "2026-12-06T15:04:21Z"
+   "time_utc": "2026-12-06T17:01:21Z"
   },
   {
    "mmsi": "378114475",
@@ -76,11 +76,13 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 3,
-  "fleet_messages": 4,
+  "fleet_messages": 1,
   "connection_attempts": 1,
+  "errors": [
+   "prova Manica: TimeoutError: timed out during opening handshake"
+  ],
   "fleet_size": 21,
-  "received_this_run": 4,
+  "received_this_run": 1,
   "listen_seconds": 480
  }
 }
