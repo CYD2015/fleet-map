@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T17:22:08Z",
+ "generated_utc": "2026-12-07T19:45:36Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -13,10 +13,10 @@
   {
    "mmsi": "215186000",
    "name": "ARTISAN",
-   "lat": 37.93183,
+   "lat": 37.93181,
    "lon": 23.65054,
    "sog": 0,
-   "time_utc": "2026-12-07T15:25:44Z"
+   "time_utc": "2026-12-07T19:40:46Z"
   },
   {
    "mmsi": "319187600",
@@ -30,17 +30,17 @@
    "mmsi": "256517000",
    "name": "KASPER 7",
    "lat": 43.73595,
-   "lon": 7.42796,
+   "lon": 7.42797,
    "sog": 0,
-   "time_utc": "2026-12-07T05:30:18Z"
+   "time_utc": "2026-12-07T19:39:22Z"
   },
   {
    "mmsi": "256922000",
    "name": "PAPA JOE",
-   "lat": 44.4089,
-   "lon": 8.92157,
+   "lat": 44.40891,
+   "lon": 8.92155,
    "sog": 0,
-   "time_utc": "2026-12-07T13:42:02Z"
+   "time_utc": "2026-12-07T19:42:02Z"
   },
   {
    "mmsi": "319015100",
@@ -76,11 +76,10 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 4,
-  "fleet_messages": 5,
-  "connection_attempts": 2,
+  "fleet_messages": 3,
+  "connection_attempts": 1,
   "errors": [
-   "tentativo 1: TimeoutError: timed out during opening handshake"
+   "prova Manica: TimeoutError: timed out during opening handshake"
   ],
   "fleet_size": 21,
   "received_this_run": 3,
