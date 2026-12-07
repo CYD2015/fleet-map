@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T21:17:37Z",
+ "generated_utc": "2026-12-07T23:24:57Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -16,7 +16,7 @@
    "lat": 37.93182,
    "lon": 23.65055,
    "sog": 0,
-   "time_utc": "2026-12-07T21:13:47Z"
+   "time_utc": "2026-12-07T23:20:55Z"
   },
   {
    "mmsi": "319187600",
@@ -37,18 +37,18 @@
   {
    "mmsi": "256922000",
    "name": "PAPA JOE",
-   "lat": 44.40891,
-   "lon": 8.92155,
+   "lat": 44.4089,
+   "lon": 8.92157,
    "sog": 0,
-   "time_utc": "2026-12-07T19:42:02Z"
+   "time_utc": "2026-12-07T23:18:02Z"
   },
   {
    "mmsi": "319015100",
    "name": "SUNRAYS",
-   "lat": 26.09989,
-   "lon": -80.11791,
+   "lat": 26.09987,
+   "lon": -80.1179,
    "sog": 0,
-   "time_utc": "2026-12-07T21:17:34Z"
+   "time_utc": "2026-12-07T23:20:33Z"
   },
   {
    "mmsi": "319321400",
@@ -76,11 +76,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 0,
-  "fleet_messages": 5,
+  "stream_test_messages_15s": 6,
+  "fleet_messages": 3,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 4,
+  "received_this_run": 3,
   "listen_seconds": 480
  }
 }
