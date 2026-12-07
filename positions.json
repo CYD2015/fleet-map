@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-07T09:48:11Z",
+ "generated_utc": "2026-12-07T11:28:09Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
    "lat": 43.58664,
-   "lon": 7.13044,
+   "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-07T01:29:17Z"
+   "time_utc": "2026-12-07T11:26:20Z"
   },
   {
    "mmsi": "215186000",
@@ -37,18 +37,18 @@
   {
    "mmsi": "256922000",
    "name": "PAPA JOE",
-   "lat": 44.40891,
-   "lon": 8.92156,
+   "lat": 44.40889,
+   "lon": 8.92157,
    "sog": 0,
-   "time_utc": "2026-12-07T05:30:02Z"
+   "time_utc": "2026-12-07T11:27:02Z"
   },
   {
    "mmsi": "319015100",
    "name": "SUNRAYS",
-   "lat": 26.09987,
+   "lat": 26.09988,
    "lon": -80.11791,
    "sog": 0,
-   "time_utc": "2026-12-07T09:44:34Z"
+   "time_utc": "2026-12-07T11:26:34Z"
   },
   {
    "mmsi": "319321400",
@@ -64,7 +64,7 @@
    "lat": 44.41683,
    "lon": 8.83746,
    "sog": 0,
-   "time_utc": "2026-12-07T05:31:02Z"
+   "time_utc": "2026-12-07T11:28:05Z"
   },
   {
    "mmsi": "368376870",
@@ -76,8 +76,8 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 1,
-  "fleet_messages": 3,
+  "stream_test_messages_15s": 5,
+  "fleet_messages": 5,
   "connection_attempts": 5,
   "errors": [
    "tentativo 1: TimeoutError: timed out during opening handshake",
@@ -86,7 +86,7 @@
    "tentativo 4: TimeoutError: timed out during opening handshake"
   ],
   "fleet_size": 21,
-  "received_this_run": 3,
+  "received_this_run": 4,
   "listen_seconds": 480
  }
 }
