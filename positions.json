@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T07:56:54Z",
+ "generated_utc": "2026-12-07T09:48:11Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -21,10 +21,10 @@
   {
    "mmsi": "319187600",
    "name": "LADY A",
-   "lat": 44.39494,
-   "lon": 8.93265,
+   "lat": 44.39504,
+   "lon": 8.93258,
    "sog": 0,
-   "time_utc": "2026-12-07T07:54:31Z"
+   "time_utc": "2026-12-07T09:42:38Z"
   },
   {
    "mmsi": "256517000",
@@ -46,9 +46,9 @@
    "mmsi": "319015100",
    "name": "SUNRAYS",
    "lat": 26.09987,
-   "lon": -80.1179,
+   "lon": -80.11791,
    "sog": 0,
-   "time_utc": "2026-12-07T07:56:33Z"
+   "time_utc": "2026-12-07T09:44:34Z"
   },
   {
    "mmsi": "319321400",
@@ -69,20 +69,24 @@
   {
    "mmsi": "368376870",
    "name": "A SALT WEAPON",
-   "lat": 26.08701,
-   "lon": -80.1865,
+   "lat": 26.08702,
+   "lon": -80.18649,
    "sog": 0,
-   "time_utc": "2026-12-06T19:06:39Z"
+   "time_utc": "2026-12-07T09:45:24Z"
   }
  ],
  "diagnostics": {
-  "fleet_messages": 5,
-  "connection_attempts": 1,
+  "stream_test_messages_15s": 1,
+  "fleet_messages": 3,
+  "connection_attempts": 5,
   "errors": [
-   "prova Manica: TimeoutError: timed out during opening handshake"
+   "tentativo 1: TimeoutError: timed out during opening handshake",
+   "tentativo 2: TimeoutError: timed out during opening handshake",
+   "tentativo 3: TimeoutError: timed out during opening handshake",
+   "tentativo 4: TimeoutError: timed out during opening handshake"
   ],
   "fleet_size": 21,
-  "received_this_run": 4,
+  "received_this_run": 3,
   "listen_seconds": 480
  }
 }
