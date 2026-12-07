@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T11:28:09Z",
+ "generated_utc": "2026-12-07T13:42:52Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -8,7 +8,7 @@
    "lat": 43.58664,
    "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-07T11:26:20Z"
+   "time_utc": "2026-12-07T13:41:21Z"
   },
   {
    "mmsi": "215186000",
@@ -21,10 +21,10 @@
   {
    "mmsi": "319187600",
    "name": "LADY A",
-   "lat": 44.39504,
-   "lon": 8.93258,
+   "lat": 44.39494,
+   "lon": 8.93267,
    "sog": 0,
-   "time_utc": "2026-12-07T09:42:38Z"
+   "time_utc": "2026-12-07T13:42:36Z"
   },
   {
    "mmsi": "256517000",
@@ -37,18 +37,18 @@
   {
    "mmsi": "256922000",
    "name": "PAPA JOE",
-   "lat": 44.40889,
+   "lat": 44.4089,
    "lon": 8.92157,
    "sog": 0,
-   "time_utc": "2026-12-07T11:27:02Z"
+   "time_utc": "2026-12-07T13:42:02Z"
   },
   {
    "mmsi": "319015100",
    "name": "SUNRAYS",
-   "lat": 26.09988,
-   "lon": -80.11791,
+   "lat": 26.09987,
+   "lon": -80.11788,
    "sog": 0,
-   "time_utc": "2026-12-07T11:26:34Z"
+   "time_utc": "2026-12-07T13:41:34Z"
   },
   {
    "mmsi": "319321400",
@@ -61,32 +61,26 @@
   {
    "mmsi": "378114475",
    "name": "SINGOLARE",
-   "lat": 44.41683,
+   "lat": 44.41684,
    "lon": 8.83746,
    "sog": 0,
-   "time_utc": "2026-12-07T11:28:05Z"
+   "time_utc": "2026-12-07T13:40:04Z"
   },
   {
    "mmsi": "368376870",
    "name": "A SALT WEAPON",
-   "lat": 26.08702,
-   "lon": -80.18649,
+   "lat": 26.087,
+   "lon": -80.18651,
    "sog": 0,
-   "time_utc": "2026-12-07T09:45:24Z"
+   "time_utc": "2026-12-07T13:42:33Z"
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 5,
-  "fleet_messages": 5,
-  "connection_attempts": 5,
-  "errors": [
-   "tentativo 1: TimeoutError: timed out during opening handshake",
-   "tentativo 2: TimeoutError: timed out during opening handshake",
-   "tentativo 3: TimeoutError: timed out during opening handshake",
-   "tentativo 4: TimeoutError: timed out during opening handshake"
-  ],
+  "stream_test_messages_15s": 2,
+  "fleet_messages": 8,
+  "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 4,
+  "received_this_run": 6,
   "listen_seconds": 480
  }
 }
