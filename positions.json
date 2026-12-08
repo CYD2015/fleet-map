@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-08T19:21:58Z",
+ "generated_utc": "2026-12-08T21:10:10Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
    "lat": 43.58663,
-   "lon": 7.13044,
+   "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-08T19:14:29Z"
+   "time_utc": "2026-12-08T21:05:30Z"
   },
   {
    "mmsi": "215186000",
@@ -76,11 +76,14 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 6,
-  "fleet_messages": 3,
-  "connection_attempts": 1,
+  "fleet_messages": 1,
+  "connection_attempts": 2,
+  "errors": [
+   "prova Manica: TimeoutError: timed out during opening handshake",
+   "tentativo 1: TimeoutError: timed out during opening handshake"
+  ],
   "fleet_size": 21,
-  "received_this_run": 3,
+  "received_this_run": 1,
   "listen_seconds": 480
  }
 }
