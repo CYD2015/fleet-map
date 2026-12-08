@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T13:39:04Z",
+ "generated_utc": "2026-12-08T15:26:22Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -53,10 +53,10 @@
   {
    "mmsi": "319321400",
    "name": "ANDALA II",
-   "lat": 26.09865,
-   "lon": -80.1636,
+   "lat": 26.09864,
+   "lon": -80.16359,
    "sog": 0,
-   "time_utc": "2026-12-08T05:22:30Z"
+   "time_utc": "2026-12-08T15:25:36Z"
   },
   {
    "mmsi": "378114475",
@@ -69,22 +69,23 @@
   {
    "mmsi": "368376870",
    "name": "A SALT WEAPON",
-   "lat": 26.08701,
+   "lat": 26.087,
    "lon": -80.18649,
    "sog": 0,
-   "time_utc": "2026-12-08T07:36:32Z"
+   "time_utc": "2026-12-08T15:21:58Z"
   }
  ],
  "diagnostics": {
-  "fleet_messages": 2,
-  "connection_attempts": 3,
+  "stream_test_messages_15s": 0,
+  "fleet_messages": 3,
+  "connection_attempts": 4,
   "errors": [
-   "prova Manica: TimeoutError: timed out during opening handshake",
    "tentativo 1: TimeoutError: timed out during opening handshake",
-   "tentativo 2: TimeoutError: timed out during opening handshake"
+   "tentativo 2: TimeoutError: timed out during opening handshake",
+   "tentativo 3: TimeoutError: timed out during opening handshake"
   ],
   "fleet_size": 21,
-  "received_this_run": 1,
+  "received_this_run": 2,
   "listen_seconds": 480
  }
 }
