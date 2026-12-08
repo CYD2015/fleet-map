@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T03:18:25Z",
+ "generated_utc": "2026-12-08T05:25:25Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -16,23 +16,23 @@
    "lat": 37.93182,
    "lon": 23.65054,
    "sog": 0,
-   "time_utc": "2026-12-08T01:29:52Z"
+   "time_utc": "2026-12-08T05:17:54Z"
   },
   {
    "mmsi": "319187600",
    "name": "LADY A",
-   "lat": 44.40817,
+   "lat": 44.40818,
    "lon": 8.91914,
    "sog": 0,
-   "time_utc": "2026-12-08T01:29:18Z"
+   "time_utc": "2026-12-08T05:20:16Z"
   },
   {
    "mmsi": "256517000",
    "name": "KASPER 7",
    "lat": 43.73595,
-   "lon": 7.42797,
+   "lon": 7.42795,
    "sog": 0,
-   "time_utc": "2026-12-07T19:39:22Z"
+   "time_utc": "2026-12-08T05:21:24Z"
   },
   {
    "mmsi": "256922000",
@@ -53,18 +53,18 @@
   {
    "mmsi": "319321400",
    "name": "ANDALA II",
-   "lat": 26.09864,
-   "lon": -80.16359,
+   "lat": 26.09865,
+   "lon": -80.1636,
    "sog": 0,
-   "time_utc": "2026-12-08T03:16:31Z"
+   "time_utc": "2026-12-08T05:22:30Z"
   },
   {
    "mmsi": "378114475",
    "name": "SINGOLARE",
    "lat": 44.41683,
-   "lon": 8.83747,
+   "lon": 8.83746,
    "sog": 0,
-   "time_utc": "2026-12-08T03:13:06Z"
+   "time_utc": "2026-12-08T05:19:01Z"
   },
   {
    "mmsi": "368376870",
@@ -76,14 +76,13 @@
   }
  ],
  "diagnostics": {
-  "fleet_messages": 4,
-  "connection_attempts": 2,
+  "fleet_messages": 5,
+  "connection_attempts": 1,
   "errors": [
-   "prova Manica: TimeoutError: timed out during opening handshake",
-   "tentativo 1: TimeoutError: timed out during opening handshake"
+   "prova Manica: TimeoutError: timed out during opening handshake"
   ],
   "fleet_size": 21,
-  "received_this_run": 4,
+  "received_this_run": 5,
   "listen_seconds": 480
  }
 }
