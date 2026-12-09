@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-09T19:24:44Z",
+ "generated_utc": "2026-12-09T21:26:51Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
    "lat": 43.58664,
-   "lon": 7.13044,
+   "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-09T17:47:49Z"
+   "time_utc": "2026-12-09T21:23:33Z"
   },
   {
    "mmsi": "215186000",
@@ -24,15 +24,15 @@
    "lat": 44.40817,
    "lon": 8.91914,
    "sog": 0,
-   "time_utc": "2026-12-09T11:53:21Z"
+   "time_utc": "2026-12-09T21:20:52Z"
   },
   {
    "mmsi": "256517000",
    "name": "KASPER 7",
-   "lat": 43.73595,
-   "lon": 7.42795,
+   "lat": 43.73594,
+   "lon": 7.42796,
    "sog": 0,
-   "time_utc": "2026-12-09T17:48:28Z"
+   "time_utc": "2026-12-09T21:24:37Z"
   },
   {
    "mmsi": "256922000",
@@ -76,11 +76,9 @@
   }
  ],
  "diagnostics": {
+  "stream_test_messages_15s": 0,
   "fleet_messages": 4,
   "connection_attempts": 1,
-  "errors": [
-   "prova Manica: TimeoutError: timed out during opening handshake"
-  ],
   "fleet_size": 21,
   "received_this_run": 3,
   "listen_seconds": 480
