@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T11:58:44Z",
+ "generated_utc": "2026-12-09T14:00:57Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -16,7 +16,7 @@
    "lat": 37.93182,
    "lon": 23.65055,
    "sog": 0,
-   "time_utc": "2026-12-09T10:09:09Z"
+   "time_utc": "2026-12-09T13:57:11Z"
   },
   {
    "mmsi": "319187600",
@@ -76,13 +76,11 @@
   }
  ],
  "diagnostics": {
-  "fleet_messages": 5,
+  "stream_test_messages_15s": 0,
+  "fleet_messages": 1,
   "connection_attempts": 1,
-  "errors": [
-   "prova Manica: TimeoutError: timed out during opening handshake"
-  ],
   "fleet_size": 21,
-  "received_this_run": 4,
+  "received_this_run": 1,
   "listen_seconds": 480
  }
 }
