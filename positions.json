@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-09T03:36:13Z",
+ "generated_utc": "2026-12-09T05:55:26Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
-   "lat": 43.58663,
-   "lon": 7.13044,
+   "lat": 43.58664,
+   "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-09T03:32:35Z"
+   "time_utc": "2026-12-09T05:50:30Z"
   },
   {
    "mmsi": "215186000",
@@ -45,10 +45,10 @@
   {
    "mmsi": "319015100",
    "name": "SUNRAYS",
-   "lat": 26.09988,
-   "lon": -80.11791,
+   "lat": 26.09987,
+   "lon": -80.11789,
    "sog": 0,
-   "time_utc": "2026-12-09T03:29:34Z"
+   "time_utc": "2026-12-09T05:53:34Z"
   },
   {
    "mmsi": "319321400",
@@ -76,12 +76,9 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 5,
+  "stream_test_messages_15s": 0,
   "fleet_messages": 2,
-  "connection_attempts": 2,
-  "errors": [
-   "tentativo 1: TimeoutError: timed out during opening handshake"
-  ],
+  "connection_attempts": 1,
   "fleet_size": 21,
   "received_this_run": 2,
   "listen_seconds": 480
