@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T17:51:32Z",
+ "generated_utc": "2026-12-09T19:24:44Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -14,9 +14,9 @@
    "mmsi": "215186000",
    "name": "ARTISAN",
    "lat": 37.93182,
-   "lon": 23.65055,
+   "lon": 23.65054,
    "sog": 0,
-   "time_utc": "2026-12-09T15:54:12Z"
+   "time_utc": "2026-12-09T19:21:14Z"
   },
   {
    "mmsi": "319187600",
@@ -53,10 +53,10 @@
   {
    "mmsi": "319321400",
    "name": "ANDALA II",
-   "lat": 26.09865,
-   "lon": -80.16359,
+   "lat": 26.09864,
+   "lon": -80.16358,
    "sog": 0,
-   "time_utc": "2026-12-09T15:55:43Z"
+   "time_utc": "2026-12-09T19:22:44Z"
   },
   {
    "mmsi": "378114475",
@@ -64,7 +64,7 @@
    "lat": 44.41683,
    "lon": 8.83746,
    "sog": 0,
-   "time_utc": "2026-12-08T09:28:08Z"
+   "time_utc": "2026-12-09T19:19:18Z"
   },
   {
    "mmsi": "368376870",
@@ -76,9 +76,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 0,
-  "fleet_messages": 5,
+  "fleet_messages": 4,
   "connection_attempts": 1,
+  "errors": [
+   "prova Manica: TimeoutError: timed out during opening handshake"
+  ],
   "fleet_size": 21,
   "received_this_run": 3,
   "listen_seconds": 480
