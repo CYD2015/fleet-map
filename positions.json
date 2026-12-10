@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-10T10:22:51Z",
+ "generated_utc": "2026-12-10T12:04:59Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
    "lat": 43.58664,
-   "lon": 7.13044,
+   "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-10T10:20:40Z"
+   "time_utc": "2026-12-10T11:59:38Z"
   },
   {
    "mmsi": "215186000",
@@ -16,23 +16,23 @@
    "lat": 37.93182,
    "lon": 23.65055,
    "sog": 0,
-   "time_utc": "2026-12-10T10:15:22Z"
+   "time_utc": "2026-12-10T12:03:23Z"
   },
   {
    "mmsi": "319261500",
    "name": "BRAVISSIMA",
-   "lat": 26.74778,
-   "lon": -80.04879,
+   "lat": 26.74775,
+   "lon": -80.04878,
    "sog": 0,
-   "time_utc": "2026-12-10T01:55:02Z"
+   "time_utc": "2026-12-10T12:01:08Z"
   },
   {
    "mmsi": "319187600",
    "name": "LADY A",
    "lat": 44.40817,
-   "lon": 8.91914,
+   "lon": 8.91915,
    "sog": 0,
-   "time_utc": "2026-12-10T08:08:31Z"
+   "time_utc": "2026-12-10T11:59:31Z"
   },
   {
    "mmsi": "256517000",
@@ -45,10 +45,10 @@
   {
    "mmsi": "256922000",
    "name": "PAPA JOE",
-   "lat": 44.4089,
-   "lon": 8.92158,
+   "lat": 44.40888,
+   "lon": 8.92157,
    "sog": 0,
-   "time_utc": "2026-12-10T10:18:02Z"
+   "time_utc": "2026-12-10T12:03:02Z"
   },
   {
    "mmsi": "319015100",
@@ -84,7 +84,7 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 24,
+  "stream_test_messages_15s": 4,
   "fleet_messages": 5,
   "connection_attempts": 1,
   "fleet_size": 21,
