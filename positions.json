@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-10T02:00:35Z",
+ "generated_utc": "2026-12-10T03:59:56Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -8,7 +8,7 @@
    "lat": 43.58664,
    "lon": 7.13044,
    "sog": 0,
-   "time_utc": "2026-12-09T23:23:33Z"
+   "time_utc": "2026-12-10T03:59:39Z"
   },
   {
    "mmsi": "215186000",
@@ -70,9 +70,9 @@
    "mmsi": "378114475",
    "name": "SINGOLARE",
    "lat": 44.41683,
-   "lon": 8.83746,
+   "lon": 8.83745,
    "sog": 0,
-   "time_utc": "2026-12-09T19:19:18Z"
+   "time_utc": "2026-12-10T03:55:18Z"
   },
   {
    "mmsi": "368376870",
@@ -84,11 +84,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 5,
-  "fleet_messages": 6,
+  "stream_test_messages_15s": 1,
+  "fleet_messages": 2,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 5,
+  "received_this_run": 2,
   "listen_seconds": 480
  }
 }
