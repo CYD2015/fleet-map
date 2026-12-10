@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-10T14:07:41Z",
+ "generated_utc": "2026-12-10T16:05:55Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -54,9 +54,9 @@
    "mmsi": "319015100",
    "name": "SUNRAYS",
    "lat": 26.09987,
-   "lon": -80.1179,
+   "lon": -80.11791,
    "sog": 0,
-   "time_utc": "2026-12-09T23:20:34Z"
+   "time_utc": "2026-12-10T16:02:34Z"
   },
   {
    "mmsi": "319321400",
@@ -84,11 +84,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 3,
-  "fleet_messages": 4,
+  "stream_test_messages_15s": 5,
+  "fleet_messages": 1,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 4,
+  "received_this_run": 1,
   "listen_seconds": 480
  }
 }
