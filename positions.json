@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-11T21:29:55Z",
+ "generated_utc": "2026-12-11T23:29:12Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
-   "lat": 43.58663,
-   "lon": 7.13044,
+   "lat": 43.58664,
+   "lon": 7.13043,
    "sog": 0,
-   "time_utc": "2026-12-11T17:44:50Z"
+   "time_utc": "2026-12-11T23:23:48Z"
   },
   {
    "mmsi": "215186000",
@@ -16,7 +16,7 @@
    "lat": 37.93182,
    "lon": 23.65054,
    "sog": 0,
-   "time_utc": "2026-12-11T19:39:40Z"
+   "time_utc": "2026-12-11T23:24:42Z"
   },
   {
    "mmsi": "319261500",
@@ -37,10 +37,10 @@
   {
    "mmsi": "256517000",
    "name": "KASPER 7",
-   "lat": 43.73595,
-   "lon": 7.42796,
+   "lat": 43.73594,
+   "lon": 7.42795,
    "sog": 0,
-   "time_utc": "2026-12-11T21:27:50Z"
+   "time_utc": "2026-12-11T23:27:43Z"
   },
   {
    "mmsi": "256922000",
@@ -61,10 +61,10 @@
   {
    "mmsi": "319321400",
    "name": "ANDALA II",
-   "lat": 26.09865,
-   "lon": -80.16358,
+   "lat": 26.09864,
+   "lon": -80.16357,
    "sog": 0,
-   "time_utc": "2026-12-11T21:29:00Z"
+   "time_utc": "2026-12-11T23:25:53Z"
   },
   {
    "mmsi": "378114475",
@@ -84,7 +84,7 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 1,
+  "stream_test_messages_15s": 0,
   "fleet_messages": 5,
   "connection_attempts": 1,
   "fleet_size": 21,
