@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T02:00:50Z",
+ "generated_utc": "2026-12-11T03:59:21Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -37,10 +37,10 @@
   {
    "mmsi": "256517000",
    "name": "KASPER 7",
-   "lat": 43.73595,
+   "lat": 43.73594,
    "lon": 7.42795,
    "sog": 0,
-   "time_utc": "2026-12-10T19:42:36Z"
+   "time_utc": "2026-12-11T03:57:56Z"
   },
   {
    "mmsi": "256922000",
@@ -84,11 +84,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 4,
-  "fleet_messages": 5,
+  "stream_test_messages_15s": 0,
+  "fleet_messages": 1,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 4,
+  "received_this_run": 1,
   "listen_seconds": 480
  }
 }
