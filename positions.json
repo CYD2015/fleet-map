@@ -1,22 +1,22 @@
 {
- "generated_utc": "2026-12-10T23:43:45Z",
+ "generated_utc": "2026-12-11T02:00:50Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
-   "lat": 43.58663,
+   "lat": 43.58664,
    "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-10T21:32:43Z"
+   "time_utc": "2026-12-11T01:53:45Z"
   },
   {
    "mmsi": "215186000",
    "name": "ARTISAN",
-   "lat": 37.93181,
-   "lon": 23.65055,
+   "lat": 37.93183,
+   "lon": 23.65054,
    "sog": 0,
-   "time_utc": "2026-12-10T23:42:29Z"
+   "time_utc": "2026-12-11T01:57:31Z"
   },
   {
    "mmsi": "319261500",
@@ -29,10 +29,10 @@
   {
    "mmsi": "319187600",
    "name": "LADY A",
-   "lat": 44.40817,
-   "lon": 8.91914,
+   "lat": 44.40818,
+   "lon": 8.91915,
    "sog": 0,
-   "time_utc": "2026-12-10T21:38:28Z"
+   "time_utc": "2026-12-11T01:56:32Z"
   },
   {
    "mmsi": "256517000",
@@ -53,10 +53,10 @@
   {
    "mmsi": "319015100",
    "name": "SUNRAYS",
-   "lat": 26.09987,
-   "lon": -80.11791,
+   "lat": 26.09988,
+   "lon": -80.11792,
    "sog": 0,
-   "time_utc": "2026-12-10T21:38:34Z"
+   "time_utc": "2026-12-11T01:56:34Z"
   },
   {
    "mmsi": "319321400",
@@ -84,11 +84,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 0,
-  "fleet_messages": 3,
+  "stream_test_messages_15s": 4,
+  "fleet_messages": 5,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 2,
+  "received_this_run": 4,
   "listen_seconds": 480
  }
 }
