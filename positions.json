@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T11:26:26Z",
+ "generated_utc": "2026-12-12T13:37:54Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -38,17 +38,17 @@
    "mmsi": "256517000",
    "name": "KASPER 7",
    "lat": 43.73595,
-   "lon": 7.42795,
+   "lon": 7.42796,
    "sog": 0,
-   "time_utc": "2026-12-12T11:24:47Z"
+   "time_utc": "2026-12-12T13:36:50Z"
   },
   {
    "mmsi": "256922000",
    "name": "PAPA JOE",
-   "lat": 44.40889,
-   "lon": 8.92152,
+   "lat": 44.4089,
+   "lon": 8.92156,
    "sog": 0,
-   "time_utc": "2026-12-12T09:39:02Z"
+   "time_utc": "2026-12-12T13:36:02Z"
   },
   {
    "mmsi": "319015100",
@@ -84,11 +84,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 0,
-  "fleet_messages": 8,
+  "stream_test_messages_15s": 16,
+  "fleet_messages": 4,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 6,
+  "received_this_run": 2,
   "listen_seconds": 480
  }
 }
