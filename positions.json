@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-12T13:37:54Z",
+ "generated_utc": "2026-12-12T15:24:06Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
    "lat": 43.58663,
-   "lon": 7.13046,
+   "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-12T11:20:55Z"
+   "time_utc": "2026-12-12T15:20:54Z"
   },
   {
    "mmsi": "215186000",
@@ -32,7 +32,7 @@
    "lat": 44.40817,
    "lon": 8.91915,
    "sog": 0,
-   "time_utc": "2026-12-12T11:20:44Z"
+   "time_utc": "2026-12-12T15:17:47Z"
   },
   {
    "mmsi": "256517000",
@@ -53,18 +53,18 @@
   {
    "mmsi": "319015100",
    "name": "SUNRAYS",
-   "lat": 26.09986,
-   "lon": -80.1179,
+   "lat": 26.09989,
+   "lon": -80.11788,
    "sog": 0,
-   "time_utc": "2026-12-12T11:20:35Z"
+   "time_utc": "2026-12-12T15:23:34Z"
   },
   {
    "mmsi": "319321400",
    "name": "ANDALA II",
    "lat": 26.09864,
-   "lon": -80.16358,
+   "lon": -80.16357,
    "sog": 0,
-   "time_utc": "2026-12-12T03:43:58Z"
+   "time_utc": "2026-12-12T15:22:58Z"
   },
   {
    "mmsi": "378114475",
@@ -84,11 +84,14 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 16,
+  "stream_test_messages_15s": 9,
   "fleet_messages": 4,
-  "connection_attempts": 1,
+  "connection_attempts": 2,
+  "errors": [
+   "tentativo 1: TimeoutError: timed out during opening handshake"
+  ],
   "fleet_size": 21,
-  "received_this_run": 2,
+  "received_this_run": 4,
   "listen_seconds": 480
  }
 }
