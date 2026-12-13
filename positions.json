@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-13T17:28:26Z",
+ "generated_utc": "2026-12-13T19:32:00Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -8,15 +8,15 @@
    "lat": 43.58664,
    "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-13T13:42:00Z"
+   "time_utc": "2026-12-13T19:29:57Z"
   },
   {
    "mmsi": "319236800",
    "name": "CALEX",
-   "lat": 32.09835,
+   "lat": 32.09834,
    "lon": -81.11136,
    "sog": 0,
-   "time_utc": "2026-12-13T17:24:41Z"
+   "time_utc": "2026-12-13T19:30:43Z"
   },
   {
    "mmsi": "215186000",
@@ -45,26 +45,26 @@
   {
    "mmsi": "256517000",
    "name": "KASPER 7",
-   "lat": 43.73595,
-   "lon": 7.42795,
+   "lat": 43.73594,
+   "lon": 7.42794,
    "sog": 0,
-   "time_utc": "2026-12-13T17:21:58Z"
+   "time_utc": "2026-12-13T19:31:00Z"
   },
   {
    "mmsi": "256922000",
    "name": "PAPA JOE",
-   "lat": 44.40888,
-   "lon": 8.92156,
+   "lat": 44.4089,
+   "lon": 8.92157,
    "sog": 0,
-   "time_utc": "2026-12-13T15:24:02Z"
+   "time_utc": "2026-12-13T19:30:02Z"
   },
   {
    "mmsi": "319015100",
    "name": "SUNRAYS",
-   "lat": 25.97886,
-   "lon": -80.02029,
-   "sog": 8,
-   "time_utc": "2026-12-13T17:26:20Z"
+   "lat": 25.73075,
+   "lon": -79.93037,
+   "sog": 7.3,
+   "time_utc": "2026-12-13T19:30:00Z"
   },
   {
    "mmsi": "319321400",
@@ -100,12 +100,9 @@
   }
  ],
  "diagnostics": {
-  "fleet_messages": 5,
-  "connection_attempts": 2,
-  "errors": [
-   "prova Manica: TimeoutError: timed out during opening handshake",
-   "tentativo 1: TimeoutError: timed out during opening handshake"
-  ],
+  "stream_test_messages_15s": 11,
+  "fleet_messages": 6,
+  "connection_attempts": 1,
   "fleet_size": 21,
   "received_this_run": 5,
   "listen_seconds": 480
