@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-13T06:22:48Z",
+ "generated_utc": "2026-12-13T08:24:32Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -8,7 +8,7 @@
    "lat": 43.58664,
    "lon": 7.13044,
    "sog": 0,
-   "time_utc": "2026-12-13T06:20:56Z"
+   "time_utc": "2026-12-13T08:21:00Z"
   },
   {
    "mmsi": "215186000",
@@ -53,34 +53,34 @@
   {
    "mmsi": "319015100",
    "name": "SUNRAYS",
-   "lat": 26.09988,
-   "lon": -80.1179,
+   "lat": 26.09986,
+   "lon": -80.11792,
    "sog": 0,
-   "time_utc": "2026-12-13T03:56:33Z"
+   "time_utc": "2026-12-13T08:17:34Z"
   },
   {
    "mmsi": "319321400",
    "name": "ANDALA II",
-   "lat": 26.09864,
+   "lat": 26.09865,
    "lon": -80.16358,
    "sog": 0,
-   "time_utc": "2026-12-12T19:32:03Z"
+   "time_utc": "2026-12-13T08:20:06Z"
   },
   {
    "mmsi": "378114475",
    "name": "SINGOLARE",
-   "lat": 44.41684,
+   "lat": 44.41685,
    "lon": 8.83745,
    "sog": 0,
-   "time_utc": "2026-12-12T11:25:35Z"
+   "time_utc": "2026-12-13T08:19:34Z"
   },
   {
    "mmsi": "319187300",
    "name": "GO",
-   "lat": 18.06931,
+   "lat": 18.0693,
    "lon": -63.08785,
    "sog": 0,
-   "time_utc": "2026-12-13T03:57:08Z"
+   "time_utc": "2026-12-13T08:18:12Z"
   },
   {
    "mmsi": "368376870",
@@ -92,11 +92,13 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 16,
-  "fleet_messages": 3,
+  "fleet_messages": 5,
   "connection_attempts": 1,
+  "errors": [
+   "prova Manica: TimeoutError: timed out during opening handshake"
+  ],
   "fleet_size": 21,
-  "received_this_run": 2,
+  "received_this_run": 5,
   "listen_seconds": 480
  }
 }
