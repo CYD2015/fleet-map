@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-13T13:45:13Z",
+ "generated_utc": "2026-12-13T15:29:22Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -40,7 +40,7 @@
    "lat": 44.40817,
    "lon": 8.91914,
    "sog": 0,
-   "time_utc": "2026-12-13T06:17:50Z"
+   "time_utc": "2026-12-13T15:26:52Z"
   },
   {
    "mmsi": "256517000",
@@ -54,9 +54,9 @@
    "mmsi": "256922000",
    "name": "PAPA JOE",
    "lat": 44.40888,
-   "lon": 8.92157,
+   "lon": 8.92156,
    "sog": 0,
-   "time_utc": "2026-12-12T19:27:02Z"
+   "time_utc": "2026-12-13T15:24:02Z"
   },
   {
    "mmsi": "319015100",
@@ -70,25 +70,25 @@
    "mmsi": "319321400",
    "name": "ANDALA II",
    "lat": 26.09864,
-   "lon": -80.16357,
+   "lon": -80.16356,
    "sog": 0,
-   "time_utc": "2026-12-13T11:35:09Z"
+   "time_utc": "2026-12-13T15:23:06Z"
   },
   {
    "mmsi": "378114475",
    "name": "SINGOLARE",
-   "lat": 44.41685,
+   "lat": 44.41683,
    "lon": 8.83745,
    "sog": 0,
-   "time_utc": "2026-12-13T08:19:34Z"
+   "time_utc": "2026-12-13T15:28:39Z"
   },
   {
    "mmsi": "319187300",
    "name": "GO",
-   "lat": 18.06932,
-   "lon": -63.08785,
+   "lat": 18.06931,
+   "lon": -63.08783,
    "sog": 0,
-   "time_utc": "2026-12-13T13:39:11Z"
+   "time_utc": "2026-12-13T15:24:14Z"
   },
   {
    "mmsi": "368376870",
@@ -100,11 +100,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 8,
-  "fleet_messages": 3,
+  "stream_test_messages_15s": 0,
+  "fleet_messages": 6,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 3,
+  "received_this_run": 5,
   "listen_seconds": 480
  }
 }
