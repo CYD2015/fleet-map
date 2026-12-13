@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-13T04:03:53Z",
+ "generated_utc": "2026-12-13T06:22:48Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
-   "lat": 43.58663,
-   "lon": 7.13045,
+   "lat": 43.58664,
+   "lon": 7.13044,
    "sog": 0,
-   "time_utc": "2026-12-13T04:02:55Z"
+   "time_utc": "2026-12-13T06:20:56Z"
   },
   {
    "mmsi": "215186000",
@@ -29,10 +29,10 @@
   {
    "mmsi": "319187600",
    "name": "LADY A",
-   "lat": 44.40818,
+   "lat": 44.40817,
    "lon": 8.91914,
    "sog": 0,
-   "time_utc": "2026-12-13T01:56:49Z"
+   "time_utc": "2026-12-13T06:17:50Z"
   },
   {
    "mmsi": "256517000",
@@ -92,11 +92,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 8,
+  "stream_test_messages_15s": 16,
   "fleet_messages": 3,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 3,
+  "received_this_run": 2,
   "listen_seconds": 480
  }
 }
