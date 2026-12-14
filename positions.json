@@ -1,30 +1,30 @@
 {
- "generated_utc": "2026-12-14T16:08:15Z",
+ "generated_utc": "2026-12-14T17:54:13Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
    "lat": 43.58663,
-   "lon": 7.13044,
+   "lon": 7.13042,
    "sog": 0,
-   "time_utc": "2026-12-14T16:06:04Z"
+   "time_utc": "2026-12-14T17:54:03Z"
   },
   {
    "mmsi": "319236800",
    "name": "CALEX",
-   "lat": 32.09833,
+   "lat": 32.09835,
    "lon": -81.11136,
    "sog": 0,
-   "time_utc": "2026-12-14T14:03:53Z"
+   "time_utc": "2026-12-14T17:51:54Z"
   },
   {
    "mmsi": "215186000",
    "name": "ARTISAN",
-   "lat": 37.93183,
-   "lon": 23.65055,
+   "lat": 37.93182,
+   "lon": 23.65054,
    "sog": 0,
-   "time_utc": "2026-12-14T14:04:15Z"
+   "time_utc": "2026-12-14T17:52:17Z"
   },
   {
    "mmsi": "319261500",
@@ -100,15 +100,9 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 10,
+  "stream_test_messages_15s": 1,
   "fleet_messages": 4,
-  "connection_attempts": 5,
-  "errors": [
-   "tentativo 1: TimeoutError: timed out during opening handshake",
-   "tentativo 2: TimeoutError: timed out during opening handshake",
-   "tentativo 3: TimeoutError: timed out during opening handshake",
-   "tentativo 4: TimeoutError: timed out during opening handshake"
-  ],
+  "connection_attempts": 1,
   "fleet_size": 21,
   "received_this_run": 3,
   "listen_seconds": 480
