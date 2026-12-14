@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-14T02:02:27Z",
+ "generated_utc": "2026-12-14T03:57:38Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
-   "lat": 43.58664,
+   "lat": 43.58663,
    "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-13T19:29:57Z"
+   "time_utc": "2026-12-14T03:57:00Z"
   },
   {
    "mmsi": "319236800",
@@ -46,17 +46,17 @@
    "mmsi": "256517000",
    "name": "KASPER 7",
    "lat": 43.73594,
-   "lon": 7.42794,
+   "lon": 7.42796,
    "sog": 0,
-   "time_utc": "2026-12-13T19:31:00Z"
+   "time_utc": "2026-12-14T03:52:01Z"
   },
   {
    "mmsi": "256922000",
    "name": "PAPA JOE",
-   "lat": 44.40889,
-   "lon": 8.92155,
+   "lat": 44.40888,
+   "lon": 8.92157,
    "sog": 0,
-   "time_utc": "2026-12-13T23:15:02Z"
+   "time_utc": "2026-12-14T03:51:37Z"
   },
   {
    "mmsi": "319015100",
@@ -70,9 +70,9 @@
    "mmsi": "319321400",
    "name": "ANDALA II",
    "lat": 26.09864,
-   "lon": -80.16357,
+   "lon": -80.16358,
    "sog": 0,
-   "time_utc": "2026-12-13T17:23:08Z"
+   "time_utc": "2026-12-14T03:50:13Z"
   },
   {
    "mmsi": "378114475",
@@ -85,10 +85,10 @@
   {
    "mmsi": "319187300",
    "name": "GO",
-   "lat": 18.06933,
+   "lat": 18.06932,
    "lon": -63.08786,
    "sog": 0,
-   "time_utc": "2026-12-14T02:00:12Z"
+   "time_utc": "2026-12-14T03:57:15Z"
   },
   {
    "mmsi": "368376870",
@@ -100,11 +100,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 7,
-  "fleet_messages": 4,
+  "stream_test_messages_15s": 15,
+  "fleet_messages": 5,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 2,
+  "received_this_run": 5,
   "listen_seconds": 480
  }
 }
