@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T08:43:15Z",
+ "generated_utc": "2026-12-14T12:10:41Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -8,7 +8,7 @@
    "lat": 43.58663,
    "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-14T03:57:00Z"
+   "time_utc": "2026-12-14T12:06:05Z"
   },
   {
    "mmsi": "319236800",
@@ -21,10 +21,10 @@
   {
    "mmsi": "215186000",
    "name": "ARTISAN",
-   "lat": 37.93181,
-   "lon": 23.65055,
+   "lat": 37.93182,
+   "lon": 23.65056,
    "sog": 0,
-   "time_utc": "2026-12-14T08:37:12Z"
+   "time_utc": "2026-12-14T12:07:14Z"
   },
   {
    "mmsi": "319261500",
@@ -37,18 +37,18 @@
   {
    "mmsi": "319187600",
    "name": "LADY A",
-   "lat": 44.40817,
-   "lon": 8.91914,
+   "lat": 44.40816,
+   "lon": 8.91915,
    "sog": 0,
-   "time_utc": "2026-12-13T21:11:55Z"
+   "time_utc": "2026-12-14T12:08:46Z"
   },
   {
    "mmsi": "256517000",
    "name": "KASPER 7",
-   "lat": 43.73595,
-   "lon": 7.42796,
+   "lat": 43.73594,
+   "lon": 7.42795,
    "sog": 0,
-   "time_utc": "2026-12-14T06:03:57Z"
+   "time_utc": "2026-12-14T12:10:01Z"
   },
   {
    "mmsi": "256922000",
@@ -78,17 +78,17 @@
    "mmsi": "378114475",
    "name": "SINGOLARE",
    "lat": 44.41683,
-   "lon": 8.83747,
+   "lon": 8.83746,
    "sog": 0,
-   "time_utc": "2026-12-13T21:13:42Z"
+   "time_utc": "2026-12-14T12:07:46Z"
   },
   {
    "mmsi": "319187300",
    "name": "GO",
    "lat": 18.06932,
-   "lon": -63.08786,
+   "lon": -63.08787,
    "sog": 0,
-   "time_utc": "2026-12-14T03:57:15Z"
+   "time_utc": "2026-12-14T12:06:18Z"
   },
   {
    "mmsi": "368376870",
@@ -100,11 +100,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 8,
-  "fleet_messages": 2,
+  "stream_test_messages_15s": 2,
+  "fleet_messages": 7,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 2,
+  "received_this_run": 6,
   "listen_seconds": 480
  }
 }
