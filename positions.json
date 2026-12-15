@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-15T10:18:53Z",
+ "generated_utc": "2026-12-15T11:58:25Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
-   "lat": 43.58665,
-   "lon": 7.13044,
+   "lat": 43.58664,
+   "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-15T08:12:09Z"
+   "time_utc": "2026-12-15T11:51:10Z"
   },
   {
    "mmsi": "319236800",
@@ -16,15 +16,15 @@
    "lat": 32.09834,
    "lon": -81.11136,
    "sog": 0,
-   "time_utc": "2026-12-14T21:27:56Z"
+   "time_utc": "2026-12-15T11:54:28Z"
   },
   {
    "mmsi": "215186000",
    "name": "ARTISAN",
-   "lat": 37.93182,
-   "lon": 23.65055,
+   "lat": 37.93181,
+   "lon": 23.65056,
    "sog": 0,
-   "time_utc": "2026-12-15T08:13:25Z"
+   "time_utc": "2026-12-15T11:52:27Z"
   },
   {
    "mmsi": "319261500",
@@ -85,10 +85,10 @@
   {
    "mmsi": "319187300",
    "name": "GO",
-   "lat": 18.06931,
+   "lat": 18.06932,
    "lon": -63.08786,
    "sog": 0,
-   "time_utc": "2026-12-15T10:18:25Z"
+   "time_utc": "2026-12-15T11:57:24Z"
   },
   {
    "mmsi": "368376870",
@@ -100,11 +100,13 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 0,
-  "fleet_messages": 3,
+  "fleet_messages": 4,
   "connection_attempts": 1,
+  "errors": [
+   "prova Manica: TimeoutError: timed out during opening handshake"
+  ],
   "fleet_size": 21,
-  "received_this_run": 2,
+  "received_this_run": 4,
   "listen_seconds": 480
  }
 }
