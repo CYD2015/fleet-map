@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-15T02:00:08Z",
+ "generated_utc": "2026-12-15T03:58:36Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
-   "lat": 43.58664,
+   "lat": 43.58662,
    "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-15T01:57:08Z"
+   "time_utc": "2026-12-15T03:57:06Z"
   },
   {
    "mmsi": "319236800",
@@ -37,10 +37,10 @@
   {
    "mmsi": "319187600",
    "name": "LADY A",
-   "lat": 44.40819,
-   "lon": 8.91913,
+   "lat": 44.40817,
+   "lon": 8.91914,
    "sog": 0,
-   "time_utc": "2026-12-14T14:08:56Z"
+   "time_utc": "2026-12-15T03:56:54Z"
   },
   {
    "mmsi": "256517000",
@@ -53,10 +53,10 @@
   {
    "mmsi": "256922000",
    "name": "PAPA JOE",
-   "lat": 44.40889,
-   "lon": 8.92156,
+   "lat": 44.40887,
+   "lon": 8.92158,
    "sog": 0,
-   "time_utc": "2026-12-14T08:36:02Z"
+   "time_utc": "2026-12-15T03:57:02Z"
   },
   {
    "mmsi": "319015100",
@@ -69,18 +69,18 @@
   {
    "mmsi": "319321400",
    "name": "ANDALA II",
-   "lat": 26.09864,
-   "lon": -80.16358,
+   "lat": 26.09865,
+   "lon": -80.16359,
    "sog": 0,
-   "time_utc": "2026-12-14T23:37:40Z"
+   "time_utc": "2026-12-15T03:52:43Z"
   },
   {
    "mmsi": "378114475",
    "name": "SINGOLARE",
-   "lat": 44.41684,
+   "lat": 44.41682,
    "lon": 8.83746,
    "sog": 0,
-   "time_utc": "2026-12-14T19:43:46Z"
+   "time_utc": "2026-12-15T03:52:46Z"
   },
   {
    "mmsi": "319187300",
@@ -100,11 +100,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 13,
-  "fleet_messages": 2,
+  "stream_test_messages_15s": 0,
+  "fleet_messages": 6,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 2,
+  "received_this_run": 5,
   "listen_seconds": 480
  }
 }
