@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T08:15:33Z",
+ "generated_utc": "2026-12-15T10:18:53Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -48,7 +48,7 @@
    "lat": 43.73595,
    "lon": 7.42795,
    "sog": 0,
-   "time_utc": "2026-12-15T01:55:06Z"
+   "time_utc": "2026-12-15T10:16:07Z"
   },
   {
    "mmsi": "256922000",
@@ -86,9 +86,9 @@
    "mmsi": "319187300",
    "name": "GO",
    "lat": 18.06931,
-   "lon": -63.08785,
+   "lon": -63.08786,
    "sog": 0,
-   "time_utc": "2026-12-15T08:12:23Z"
+   "time_utc": "2026-12-15T10:18:25Z"
   },
   {
    "mmsi": "368376870",
@@ -100,11 +100,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 4,
-  "fleet_messages": 5,
+  "stream_test_messages_15s": 0,
+  "fleet_messages": 3,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 4,
+  "received_this_run": 2,
   "listen_seconds": 480
  }
 }
