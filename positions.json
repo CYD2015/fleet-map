@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-15T19:44:55Z",
+ "generated_utc": "2026-12-15T21:30:55Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
-   "lat": 43.58665,
-   "lon": 7.13044,
+   "lat": 43.58662,
+   "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-15T14:00:12Z"
+   "time_utc": "2026-12-15T21:24:18Z"
   },
   {
    "mmsi": "319236800",
@@ -16,7 +16,7 @@
    "lat": 32.09834,
    "lon": -81.11136,
    "sog": 0,
-   "time_utc": "2026-12-15T19:44:39Z"
+   "time_utc": "2026-12-15T21:26:41Z"
   },
   {
    "mmsi": "215186000",
@@ -53,10 +53,10 @@
   {
    "mmsi": "256922000",
    "name": "PAPA JOE",
-   "lat": 44.4089,
+   "lat": 44.40888,
    "lon": 8.92156,
    "sog": 0,
-   "time_utc": "2026-12-15T19:42:02Z"
+   "time_utc": "2026-12-15T21:30:02Z"
   },
   {
    "mmsi": "319015100",
@@ -77,10 +77,10 @@
   {
    "mmsi": "378114475",
    "name": "SINGOLARE",
-   "lat": 44.41683,
-   "lon": 8.83746,
+   "lat": 44.41681,
+   "lon": 8.83745,
    "sog": 0,
-   "time_utc": "2026-12-15T05:58:53Z"
+   "time_utc": "2026-12-15T21:25:54Z"
   },
   {
    "mmsi": "319187300",
@@ -100,8 +100,8 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 8,
-  "fleet_messages": 5,
+  "stream_test_messages_15s": 3,
+  "fleet_messages": 6,
   "connection_attempts": 1,
   "fleet_size": 21,
   "received_this_run": 4,
