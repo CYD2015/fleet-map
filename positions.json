@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T23:36:51Z",
+ "generated_utc": "2026-12-16T01:32:09Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -13,10 +13,10 @@
   {
    "mmsi": "319236800",
    "name": "CALEX",
-   "lat": 32.09834,
+   "lat": 32.09835,
    "lon": -81.11136,
    "sog": 0,
-   "time_utc": "2026-12-15T21:26:41Z"
+   "time_utc": "2026-12-16T01:26:43Z"
   },
   {
    "mmsi": "215186000",
@@ -77,18 +77,18 @@
   {
    "mmsi": "378114475",
    "name": "SINGOLARE",
-   "lat": 44.41681,
-   "lon": 8.83745,
+   "lat": 44.41684,
+   "lon": 8.83746,
    "sog": 0,
-   "time_utc": "2026-12-15T21:25:54Z"
+   "time_utc": "2026-12-16T01:28:54Z"
   },
   {
    "mmsi": "319187300",
    "name": "GO",
    "lat": 18.06933,
-   "lon": -63.08787,
+   "lon": -63.08786,
    "sog": 0,
-   "time_utc": "2026-12-15T19:42:21Z"
+   "time_utc": "2026-12-16T01:24:29Z"
   },
   {
    "mmsi": "368376870",
@@ -100,7 +100,7 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 16,
+  "stream_test_messages_15s": 12,
   "fleet_messages": 3,
   "connection_attempts": 1,
   "fleet_size": 21,
