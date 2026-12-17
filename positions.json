@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-16T22:52:32Z",
+ "generated_utc": "2026-12-17T01:16:24Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
-   "lat": 43.58663,
+   "lat": 43.58664,
    "lon": 7.13045,
    "sog": 0,
-   "time_utc": "2026-12-16T20:54:17Z"
+   "time_utc": "2026-12-17T01:12:19Z"
   },
   {
    "mmsi": "319236800",
@@ -46,9 +46,9 @@
    "mmsi": "256517000",
    "name": "KASPER 7",
    "lat": 43.73595,
-   "lon": 7.42796,
+   "lon": 7.42795,
    "sog": 0,
-   "time_utc": "2026-12-16T20:58:14Z"
+   "time_utc": "2026-12-17T01:16:17Z"
   },
   {
    "mmsi": "256922000",
@@ -78,9 +78,9 @@
    "mmsi": "378114475",
    "name": "SINGOLARE",
    "lat": 44.41684,
-   "lon": 8.83746,
+   "lon": 8.83747,
    "sog": 0,
-   "time_utc": "2026-12-16T01:28:54Z"
+   "time_utc": "2026-12-17T01:11:04Z"
   },
   {
    "mmsi": "319187300",
@@ -88,7 +88,7 @@
    "lat": 18.06932,
    "lon": -63.08785,
    "sog": 0,
-   "time_utc": "2026-12-16T11:03:41Z"
+   "time_utc": "2026-12-17T01:09:31Z"
   },
   {
    "mmsi": "368376870",
@@ -100,11 +100,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 2,
-  "fleet_messages": 1,
+  "stream_test_messages_15s": 0,
+  "fleet_messages": 6,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 1,
+  "received_this_run": 4,
   "listen_seconds": 480
  }
 }
