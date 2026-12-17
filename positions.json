@@ -1,22 +1,22 @@
 {
- "generated_utc": "2026-12-17T11:00:41Z",
+ "generated_utc": "2026-12-17T13:08:42Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
    "lat": 43.58664,
-   "lon": 7.13043,
+   "lon": 7.13044,
    "sog": 0,
-   "time_utc": "2026-12-17T05:03:25Z"
+   "time_utc": "2026-12-17T13:06:24Z"
   },
   {
    "mmsi": "319236800",
    "name": "CALEX",
-   "lat": 32.03775,
-   "lon": -80.91627,
-   "sog": 13.2,
-   "time_utc": "2026-12-16T15:05:42Z"
+   "lat": 32.09832,
+   "lon": -81.11134,
+   "sog": 0,
+   "time_utc": "2026-12-17T13:05:37Z"
   },
   {
    "mmsi": "215186000",
@@ -53,10 +53,10 @@
   {
    "mmsi": "256922000",
    "name": "PAPA JOE",
-   "lat": 44.40889,
-   "lon": 8.92158,
+   "lat": 44.4089,
+   "lon": 8.92156,
    "sog": 0,
-   "time_utc": "2026-12-17T11:00:03Z"
+   "time_utc": "2026-12-17T13:06:02Z"
   },
   {
    "mmsi": "319015100",
@@ -78,17 +78,17 @@
    "mmsi": "378114475",
    "name": "SINGOLARE",
    "lat": 44.41683,
-   "lon": 8.83747,
+   "lon": 8.83745,
    "sog": 0,
-   "time_utc": "2026-12-17T10:56:09Z"
+   "time_utc": "2026-12-17T13:02:08Z"
   },
   {
    "mmsi": "319187300",
    "name": "GO",
    "lat": 18.06931,
-   "lon": -63.08784,
+   "lon": -63.08786,
    "sog": 0,
-   "time_utc": "2026-12-17T07:15:35Z"
+   "time_utc": "2026-12-17T13:06:37Z"
   },
   {
    "mmsi": "368376870",
@@ -100,11 +100,15 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 0,
-  "fleet_messages": 2,
-  "connection_attempts": 1,
+  "fleet_messages": 5,
+  "connection_attempts": 3,
+  "errors": [
+   "prova Manica: TimeoutError: timed out during opening handshake",
+   "tentativo 1: TimeoutError: timed out during opening handshake",
+   "tentativo 2: TimeoutError: timed out during opening handshake"
+  ],
   "fleet_size": 21,
-  "received_this_run": 2,
+  "received_this_run": 5,
   "listen_seconds": 480
  }
 }
