@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T09:06:38Z",
+ "generated_utc": "2026-12-18T11:00:53Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -14,17 +14,17 @@
    "mmsi": "319236800",
    "name": "CALEX",
    "lat": 32.09598,
-   "lon": -81.11309,
+   "lon": -81.1131,
    "sog": 0,
-   "time_utc": "2026-12-18T01:09:22Z"
+   "time_utc": "2026-12-18T11:00:09Z"
   },
   {
    "mmsi": "215186000",
    "name": "ARTISAN",
    "lat": 37.93182,
-   "lon": 23.65054,
+   "lon": 23.65056,
    "sog": 0,
-   "time_utc": "2026-12-18T07:16:30Z"
+   "time_utc": "2026-12-18T10:59:52Z"
   },
   {
    "mmsi": "319261500",
@@ -54,9 +54,9 @@
    "mmsi": "256922000",
    "name": "PAPA JOE",
    "lat": 44.4089,
-   "lon": 8.92156,
+   "lon": 8.92158,
    "sog": 0,
-   "time_utc": "2026-12-18T09:06:02Z"
+   "time_utc": "2026-12-18T11:00:02Z"
   },
   {
    "mmsi": "319015100",
@@ -85,10 +85,10 @@
   {
    "mmsi": "319187300",
    "name": "GO",
-   "lat": 18.06931,
-   "lon": -63.08784,
-   "sog": 0,
-   "time_utc": "2026-12-18T09:03:42Z"
+   "lat": 18.06932,
+   "lon": -63.08785,
+   "sog": 0.1,
+   "time_utc": "2026-12-18T11:00:42Z"
   },
   {
    "mmsi": "368376870",
@@ -100,11 +100,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 0,
-  "fleet_messages": 3,
+  "stream_test_messages_15s": 5,
+  "fleet_messages": 7,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 2,
+  "received_this_run": 4,
   "listen_seconds": 480
  }
 }
