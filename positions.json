@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T20:54:30Z",
+ "generated_utc": "2026-12-18T22:51:29Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -16,15 +16,15 @@
    "lat": 32.09598,
    "lon": -81.11309,
    "sog": 0,
-   "time_utc": "2026-12-18T20:54:15Z"
+   "time_utc": "2026-12-18T22:51:15Z"
   },
   {
    "mmsi": "215186000",
    "name": "ARTISAN",
-   "lat": 37.93183,
+   "lat": 37.93182,
    "lon": 23.65055,
    "sog": 0,
-   "time_utc": "2026-12-18T18:56:53Z"
+   "time_utc": "2026-12-18T22:46:14Z"
   },
   {
    "mmsi": "319261500",
@@ -100,11 +100,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 0,
-  "fleet_messages": 6,
+  "stream_test_messages_15s": 4,
+  "fleet_messages": 3,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 4,
+  "received_this_run": 2,
   "listen_seconds": 480
  }
 }
