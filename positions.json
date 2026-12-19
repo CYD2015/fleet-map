@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T04:57:24Z",
+ "generated_utc": "2026-12-19T07:06:09Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -24,7 +24,7 @@
    "lat": 37.93182,
    "lon": 23.65054,
    "sog": 0,
-   "time_utc": "2026-12-19T04:53:51Z"
+   "time_utc": "2026-12-19T07:02:53Z"
   },
   {
    "mmsi": "319261500",
@@ -100,11 +100,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 10,
-  "fleet_messages": 7,
+  "stream_test_messages_15s": 13,
+  "fleet_messages": 1,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 4,
+  "received_this_run": 1,
   "listen_seconds": 480
  }
 }
