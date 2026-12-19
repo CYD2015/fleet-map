@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T10:49:55Z",
+ "generated_utc": "2026-12-19T13:03:29Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -100,7 +100,7 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 1,
+  "stream_test_messages_15s": 4,
   "fleet_messages": 0,
   "connection_attempts": 1,
   "fleet_size": 21,
