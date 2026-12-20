@@ -1,14 +1,14 @@
 {
- "generated_utc": "2026-12-20T04:58:08Z",
+ "generated_utc": "2026-12-20T07:07:44Z",
  "source": "AISStream.io",
  "boats": [
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
-   "lat": 43.58663,
+   "lat": 43.58664,
    "lon": 7.13044,
    "sog": 0,
-   "time_utc": "2026-12-18T20:51:33Z"
+   "time_utc": "2026-12-20T07:06:42Z"
   },
   {
    "mmsi": "319236800",
@@ -16,7 +16,7 @@
    "lat": 32.09598,
    "lon": -81.11309,
    "sog": 0,
-   "time_utc": "2026-12-19T04:52:42Z"
+   "time_utc": "2026-12-20T07:04:55Z"
   },
   {
    "mmsi": "215186000",
@@ -24,7 +24,7 @@
    "lat": 37.93182,
    "lon": 23.65054,
    "sog": 0,
-   "time_utc": "2026-12-19T07:02:53Z"
+   "time_utc": "2026-12-20T07:00:13Z"
   },
   {
    "mmsi": "319261500",
@@ -80,7 +80,7 @@
    "lat": 44.41683,
    "lon": 8.83745,
    "sog": 0,
-   "time_utc": "2026-12-19T02:53:17Z"
+   "time_utc": "2026-12-20T07:05:22Z"
   },
   {
    "mmsi": "319187300",
@@ -100,11 +100,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 1,
-  "fleet_messages": 0,
+  "stream_test_messages_15s": 9,
+  "fleet_messages": 5,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 0,
+  "received_this_run": 4,
   "listen_seconds": 480
  }
 }
