@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T15:08:15Z",
+ "generated_utc": "2026-12-21T17:04:17Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -8,7 +8,7 @@
    "lat": 43.58664,
    "lon": 7.13044,
    "sog": 0,
-   "time_utc": "2026-12-21T11:03:53Z"
+   "time_utc": "2026-12-21T17:03:48Z"
   },
   {
    "mmsi": "319236800",
@@ -21,10 +21,10 @@
   {
    "mmsi": "215186000",
    "name": "ARTISAN",
-   "lat": 37.93183,
-   "lon": 23.65055,
+   "lat": 37.93182,
+   "lon": 23.65054,
    "sog": 0,
-   "time_utc": "2026-12-21T13:17:16Z"
+   "time_utc": "2026-12-21T16:59:18Z"
   },
   {
    "mmsi": "319261500",
@@ -48,7 +48,7 @@
    "lat": 43.73595,
    "lon": 7.42795,
    "sog": 0,
-   "time_utc": "2026-12-21T15:04:47Z"
+   "time_utc": "2026-12-21T16:58:48Z"
   },
   {
    "mmsi": "256922000",
@@ -80,7 +80,7 @@
    "lat": 44.41683,
    "lon": 8.83746,
    "sog": 0,
-   "time_utc": "2026-12-21T11:05:31Z"
+   "time_utc": "2026-12-21T16:59:31Z"
   },
   {
    "mmsi": "319187300",
@@ -100,14 +100,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 15,
-  "fleet_messages": 1,
-  "connection_attempts": 2,
-  "errors": [
-   "tentativo 1: TimeoutError: timed out during opening handshake"
-  ],
+  "stream_test_messages_15s": 10,
+  "fleet_messages": 4,
+  "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 1,
+  "received_this_run": 4,
   "listen_seconds": 480
  }
 }
