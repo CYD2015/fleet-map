@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T15:06:53Z",
+ "generated_utc": "2026-12-22T17:06:54Z",
  "source": "AISStream.io",
  "boats": [
   {
@@ -13,10 +13,10 @@
   {
    "mmsi": "319211480",
    "name": "ZAZOU",
-   "lat": 43.58663,
+   "lat": 43.58664,
    "lon": 7.13044,
    "sog": 0,
-   "time_utc": "2026-12-22T15:03:56Z"
+   "time_utc": "2026-12-22T17:03:56Z"
   },
   {
    "mmsi": "319236800",
@@ -29,10 +29,10 @@
   {
    "mmsi": "215186000",
    "name": "ARTISAN",
-   "lat": 37.9318,
-   "lon": 23.65051,
+   "lat": 37.93182,
+   "lon": 23.65054,
    "sog": 0,
-   "time_utc": "2026-12-22T05:02:25Z"
+   "time_utc": "2026-12-22T17:02:10Z"
   },
   {
    "mmsi": "319261500",
@@ -54,9 +54,9 @@
    "mmsi": "256517000",
    "name": "KASPER 7",
    "lat": 43.73595,
-   "lon": 7.42795,
+   "lon": 7.42794,
    "sog": 0,
-   "time_utc": "2026-12-21T16:58:48Z"
+   "time_utc": "2026-12-22T17:04:56Z"
   },
   {
    "mmsi": "256922000",
@@ -69,18 +69,18 @@
   {
    "mmsi": "319015100",
    "name": "SUNRAYS",
-   "lat": 18.0283,
-   "lon": -63.1136,
-   "sog": 0.1,
-   "time_utc": "2026-12-22T13:14:20Z"
+   "lat": 18.02831,
+   "lon": -63.11354,
+   "sog": 0,
+   "time_utc": "2026-12-22T17:04:26Z"
   },
   {
    "mmsi": "319321400",
    "name": "ANDALA II",
-   "lat": 26.09863,
-   "lon": -80.16356,
+   "lat": 26.09865,
+   "lon": -80.16358,
    "sog": 0,
-   "time_utc": "2026-12-22T15:05:29Z"
+   "time_utc": "2026-12-22T16:59:30Z"
   },
   {
    "mmsi": "378114475",
@@ -93,10 +93,10 @@
   {
    "mmsi": "319187300",
    "name": "GO",
-   "lat": 18.06932,
-   "lon": -63.08785,
-   "sog": 0.1,
-   "time_utc": "2026-12-18T11:00:42Z"
+   "lat": 17.88852,
+   "lon": -62.85038,
+   "sog": 0,
+   "time_utc": "2026-12-22T17:03:00Z"
   },
   {
    "mmsi": "368376870",
@@ -108,11 +108,11 @@
   }
  ],
  "diagnostics": {
-  "stream_test_messages_15s": 15,
-  "fleet_messages": 3,
+  "stream_test_messages_15s": 6,
+  "fleet_messages": 8,
   "connection_attempts": 1,
   "fleet_size": 21,
-  "received_this_run": 3,
+  "received_this_run": 6,
   "listen_seconds": 480
  }
 }
